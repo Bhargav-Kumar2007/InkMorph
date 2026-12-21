@@ -1,0 +1,37 @@
+{
+  "data_root": "D:\\PROJECTS\\InkMorph\\data\\restoration_synthetic_v3",
+  "manifest": "D:\\PROJECTS\\InkMorph\\data\\restoration_synthetic_v3\\manifest.csv",
+  "output_dir": "D:\\PROJECTS\\InkMorph\\checkpoints\\restoration_unet_batch24_test",
+  "epochs_requested": 2,
+  "batch_size": 24,
+  "patch_height": 128,
+  "patch_width": 256,
+  "validation_stride": 192,
+  "base_channels": 24,
+  "learning_rate": 0.0002,
+  "weight_decay": 1e-05,
+  "edge_weight": 0.15,
+  "patience": 6,
+  "num_workers": 0,
+  "seed": 42,
+  "device": "cuda",
+  "mixed_precision": true,
+  "split_writer_counts": {
+    "train": 283,
+    "validation1": 46,
+    "validation2": 43
+  },
+  "split_line_pairs": {
+    "train": 10838,
+    "validation1": 1494,
+    "validation2": 1584
+  },
+  "patch_counts": {
+    "train_per_epoch": 10838,
+    "validation1": 5781,
+    "validation2": 5740
+  },
+  "sampler": "WeightedRandomSampler with inverse writer-frequency weights; replacement=True",
+  "loss": "L1 + edge_weight * Sobel-edge L1",
+  "model": "Residual U-Net RGB-to-RGB with GroupNorm and sigmoid output"
+}

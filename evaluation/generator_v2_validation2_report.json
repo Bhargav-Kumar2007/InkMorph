@@ -1,0 +1,36 @@
+{
+    "protocol": "validation2_strict_cross_form_five_shot",
+    "writers": 33,
+    "episodes": 33,
+    "recognition": {
+        "actual": {
+            "CER": 0.10628645495787427,
+            "WER": 0.3364485981308411
+        },
+        "posterior": {
+            "CER": 0.010369410239792612,
+            "WER": 0.04984423676012461
+        },
+        "prior": {
+            "CER": 0.010369410239792612,
+            "WER": 0.04984423676012461
+        },
+        "sample1": {
+            "CER": 0.011665586519766688,
+            "WER": 0.0529595015576324
+        },
+        "sample2": {
+            "CER": 0.011665586519766688,
+            "WER": 0.056074766355140186
+        }
+    },
+    "actual_style_similarity": 0.9165429852225564,
+    "prior_style_similarity": 0.938643292947249,
+    "prior_l1": 0.08565475475607497,
+    "posterior_l1": 0.08552890530589854,
+    "prior_sample_diversity": 0.004092858317590347,
+    "conditional_kl": 0.11327525096781113,
+    "active_dimensions": 0.8235294117647058,
+    "latent_dimensions": 64,
+    "width_mode": "oracle_target_width"
+}

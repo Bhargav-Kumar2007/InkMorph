@@ -1,0 +1,22 @@
+﻿image,variant,ocr,mean_intensity,ink_ratio,edge_variance
+prior_mean.png,original,"Ariticial intelligence is changing the way we learn , work, and commuenicate . ",244.13,0.0855,1329.12
+prior_mean.png,a0.10_s0.7,"Ariticial intelligence is changing the way we learn , work, and commuenicate . ",244.13,0.0843,1504.56
+prior_mean.png,a0.20_s0.7,"Arificial intelligence is changing the way we learn , work, and commuenicate . ",244.13,0.0838,1692.01
+prior_mean.png,a0.30_s0.7,"Arificial intelligence is changing the way we learn , work, and commuenicate . ",244.11,0.083,1889.38
+prior_mean.png,a0.10_s1.0,"Ariticial intelligence is changing the way we learn , work, and commuenicate . ",244.13,0.0841,1564.81
+prior_mean.png,a0.20_s1.0,"Arificial intelligence is changing the way we learn , work, and commuenicate . ",244.12,0.0831,1818.99
+prior_mean.png,a0.30_s1.0,"Arificial intelligence is changing the way we learn , work, and commuenicate . ",244.1,0.0822,2090.47
+sample_1.png,original,"Ariticial intelligence is changing the way we learn , work, and commuenicate . ",244.01,0.0858,1323.14
+sample_1.png,a0.10_s0.7,"Arificial intelligence is changing the way we learn , work, and commuenicate . ",244.01,0.0846,1498.14
+sample_1.png,a0.20_s0.7,"Arificial intelligence is changing the way we learn , work, and commenicate . ",244.01,0.084,1683.42
+sample_1.png,a0.30_s0.7,"Arificial intelligence is changing the way we learn , work, and commenicate . ",243.99,0.0832,1879.96
+sample_1.png,a0.10_s1.0,"Arificial intelligence is changing the way we learn , work, and commuenicate . ",244.01,0.0842,1557.38
+sample_1.png,a0.20_s1.0,"Arificial intelligence is changing the way we learn , work, and commenicate . ",244.0,0.0833,1810.47
+sample_1.png,a0.30_s1.0,"Arificial intelligence is changing the way we learn , work, and commenicate . ",243.98,0.0825,2080.53
+sample_2.png,original,"Ariticial intelligence is changing the way we learn , work, and communicate . ",244.02,0.0872,1338.77
+sample_2.png,a0.10_s0.7,"Ariticial intelligence is changing the way we learn , work, and communicate . ",244.02,0.0861,1515.3
+sample_2.png,a0.20_s0.7,"Ariticial intelligence is changing the way we learn , work, and communicate . ",244.01,0.0854,1703.9
+sample_2.png,a0.30_s0.7,"Ariticial intelligence is changing the way we learn , work, and communicate . ",244.0,0.0847,1902.94
+sample_2.png,a0.10_s1.0,"Ariticial intelligence is changing the way we learn , work, and communicate . ",244.01,0.0858,1575.69
+sample_2.png,a0.20_s1.0,"Ariticial intelligence is changing the way we learn , work, and communicate . ",244.01,0.0848,1832.01
+sample_2.png,a0.30_s1.0,"Arificial intelligence is changing the way we learn , work, and communicate . ",243.99,0.0836,2105.79

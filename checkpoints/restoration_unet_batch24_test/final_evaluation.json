@@ -1,0 +1,15 @@
+{
+  "checkpoint": "D:\\PROJECTS\\InkMorph\\checkpoints\\restoration_unet_batch24_test\\best.pt",
+  "best_epoch": 2,
+  "best_validation1_l1": 0.008389728763887438,
+  "validation2_final": {
+    "loss": 0.00866234210426903,
+    "l1": 0.00836607097008814,
+    "edge": 0.001975140677933753,
+    "psnr": 38.18270785501194,
+    "ssim": 0.9858042416256895,
+    "patches": 5740
+  },
+  "validation2_role": "independent final check; not used for checkpoint selection",
+  "test_split": "not used"
+}

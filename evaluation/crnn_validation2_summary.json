@@ -1,0 +1,8 @@
+{
+    "checkpoint_epoch": 10,
+    "checkpoint_validation1_cer": 0.08834195351049283,
+    "validation2_samples": 792,
+    "validation2_cer": 0.09865419708029197,
+    "validation2_wer": 0.3297045101088647,
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+}

@@ -1,0 +1,29 @@
+﻿image,variant,crnn_prediction,mean_intensity,ink_ratio_220,ink_ratio_245,black_pixel_ratio
+prior_mean.png,original,"Ariticial intelligence is changing the way we learn , work, and commuenicate . ",244.13,0.0855,0.2164,0.0
+prior_mean.png,gamma_1.6,"Arificial intelligence is changing the way we learn , work , and commuenicate .",238.73,0.1373,0.2743,0.0
+prior_mean.png,threshold_160,nrusicias urissinisnai icumensic .ue ini ur curn. nurki uiurssnunscurc . ,248.88,0.024,0.024,0.024
+prior_mean.png,threshold_180,trsisiciaiiurilligence icuanging ine win;y wis iearn . warli unc cummunicare . ,246.12,0.0348,0.0348,0.0348
+prior_mean.png,threshold_200,"Arrificiaiiarelligence inchanging he way we learn, uark unincammunicare . ",241.99,0.051,0.051,0.051
+prior_mean.png,threshold_220,"itistificialliotelligence is changing the way we learn , worik, antd comsunsicates . ",232.42,0.0886,0.0886,0.0886
+prior_mean.png,threshold_240,"AAn si is c#g e #  mel , # , o con",208.25,0.1833,0.1833,0.1833
+sample_1.png,original,"Ariticial intelligence is changing the way we learn , work, and commuenicate . ",244.01,0.0858,0.2202,0.0
+sample_1.png,gamma_1.6,"Arificial intelligence is changing the way we learn , work , and commenicate .",238.54,0.1387,0.2808,0.0
+sample_1.png,threshold_160,nruusician urisingisnci ci cumensuc -ue ini ur wurn. nurki uiurssnunscurc . ,248.8,0.0243,0.0243,0.0243
+sample_1.png,threshold_180,trsisiciai iurilligence i cuanging ine win; win iearn . wrli unc cummunicare . ,245.99,0.0353,0.0353,0.0353
+sample_1.png,threshold_200,"Arrificiaiiarelligence inchanging ,te way we learn, wark ani cammunicare . ",241.91,0.0513,0.0513,0.0513
+sample_1.png,threshold_220,"i#istificialliotelligence is changiarg the way we learn , work, and comsamuorisates ",232.43,0.0885,0.0885,0.0885
+sample_1.png,threshold_240,"#n i#i# a ctg #e #y meel# , # , # co",207.73,0.1854,0.1854,0.1854
+sample_2.png,original,"Ariticial intelligence is changing the way we learn , work, and communicate . ",244.02,0.0872,0.2193,0.0
+sample_2.png,gamma_1.6,"Ariticial intelligence is changing the way we learn , work , and communicate .",238.57,0.1416,0.2746,0.0
+sample_2.png,threshold_160,mruusiciai urissinisnci i cumngusi us ini ur surn. -urki uicurssunscurn . ,248.66,0.0249,0.0249,0.0249
+sample_2.png,threshold_180,#risiciai iurilligenci i cuanging inl winsy wi iearn . warki uuni cummunicare . ,246.01,0.0352,0.0352,0.0352
+sample_2.png,threshold_200,"Arrificiaiiarelligence inchanging ,he way we learn, ark uni comsmunicare . ",241.83,0.0516,0.0516,0.0516
+sample_2.png,threshold_220,"itnisificialliatelligence is changing the way we learn , wark, and comsonmunricatts",231.92,0.0905,0.0905,0.0905
+sample_2.png,threshold_240,"#AA s# s c#g  # #e l# , # , o# co",207.36,0.1868,0.1868,0.1868
+sample_3.png,original,"Ariticial intelligence is changing the way we learn , work, and commuenicate . ",244.08,0.0868,0.2188,0.0
+sample_3.png,gamma_1.6,"Arificial intelligence is changing the way we learn , work , and commuenicate .",238.64,0.1398,0.2755,0.0
+sample_3.png,threshold_160,nrusicini urissiisnci cicumensii .us ini ur urn. -urkiui curssnunscurns . ,248.87,0.024,0.024,0.024
+sample_3.png,threshold_180,Arsisiciai iurilligenci icuangina ine wini uic earn . warli uuna cummunicare . ,246.13,0.0348,0.0348,0.0348
+sample_3.png,threshold_200,"Arrificiaiiarelligence ininanging the way we learn, uark unincammunicare . ",241.92,0.0513,0.0513,0.0513
+sample_3.png,threshold_220,"itisificialliatelligence is changiorg the way we learn , wark, and comsonmunricattes ",232.09,0.0898,0.0898,0.0898
+sample_3.png,threshold_240,"AAn# ii# s c#g te #  mel ,  , # c#",207.62,0.1858,0.1858,0.1858

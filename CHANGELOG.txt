@@ -1,0 +1,10 @@
+InkMorph synthetic restoration dataset generator v2
+
+1. Fixed severe selection bias from taking the first N CSV rows.
+2. Added writer-balanced round-robin sampling with deterministic seeds.
+3. Added unit tests for first-round writer coverage and balanced subsequent rounds.
+4. Expanded built-in rule strength, thickness, spacing, and per-line variation.
+5. Added rule_strength and rule_thickness to manifest records.
+6. Added per-split writer distribution statistics to config.json.
+7. Default output moved to data/restoration_synthetic_v2; v1 remains untouched.
+8. IAM test split remains excluded.

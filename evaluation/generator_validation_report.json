@@ -1,0 +1,17 @@
+{
+    "evaluation_protocol": "strict_cross_form_five_shot",
+    "writers": 28,
+    "episodes": 28,
+    "posterior_l1": 0.08987945464572736,
+    "prior_l1": 0.09009423918489899,
+    "target_crnn_cer": 0.06520090978013647,
+    "posterior_crnn_cer": 0.9325246398786959,
+    "prior_crnn_cer": 0.9317664897649734,
+    "target_crnn_wer": 0.232,
+    "posterior_crnn_wer": 1.0,
+    "prior_crnn_wer": 1.0,
+    "style_cosine_similarity": -0.11142969550564885,
+    "prior_sample_diversity": 0.010213803474990917,
+    "width_mode": "oracle_target_width",
+    "note": "Target widths are supplied from validation images to isolate handwriting synthesis quality. This is not an inference-time width prediction result."
+}

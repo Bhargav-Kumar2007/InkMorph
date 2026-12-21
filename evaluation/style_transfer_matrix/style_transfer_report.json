@@ -1,0 +1,70 @@
+{
+    "text": "Artificial intelligence is changing the world.",
+    "writers": [
+        "169",
+        "170",
+        "171"
+    ],
+    "reference_similarity_matrix": [
+        [
+            1.0,
+            0.4472489655017853,
+            0.12562814354896545
+        ],
+        [
+            0.4472489655017853,
+            1.0,
+            -0.036541275680065155
+        ],
+        [
+            0.12562814354896545,
+            -0.036541275680065155,
+            1.0
+        ]
+    ],
+    "generated_similarity_matrix": [
+        [
+            0.9766762852668762,
+            0.4865422248840332,
+            0.0813947468996048
+        ],
+        [
+            0.4292018413543701,
+            0.9578454494476318,
+            -0.2689876854419708
+        ],
+        [
+            0.19342954456806183,
+            -0.026355382055044174,
+            0.9722959995269775
+        ]
+    ],
+    "retrieval_accuracy": 1.0,
+    "mean_matching_margin": 0.5992147078116735,
+    "individual_results": [
+        {
+            "generated_writer": "169",
+            "predicted_writer": "169",
+            "own_similarity": 0.9766762852668762,
+            "best_other_similarity": 0.4865422248840332,
+            "matching_margin": 0.490134060382843,
+            "correct_match": true
+        },
+        {
+            "generated_writer": "170",
+            "predicted_writer": "170",
+            "own_similarity": 0.9578454494476318,
+            "best_other_similarity": 0.4292018413543701,
+            "matching_margin": 0.5286436080932617,
+            "correct_match": true
+        },
+        {
+            "generated_writer": "171",
+            "predicted_writer": "171",
+            "own_similarity": 0.9722959995269775,
+            "best_other_similarity": 0.19342954456806183,
+            "matching_margin": 0.7788664549589157,
+            "correct_match": true
+        }
+    ]
+}

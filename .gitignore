@@ -1,0 +1,32 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Large datasets and raw/personal images
+data/
+
+# Model weights (large binary files; keep config/metrics JSON & CSV)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# Logs and temporary outputs
+logs/
+outputs/
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

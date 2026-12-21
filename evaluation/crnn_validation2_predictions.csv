@@ -1,0 +1,793 @@
+﻿line_id,writer_id,reference,prediction,character_errors,character_count,line_cer,word_errors
+d01-052-07,177,text with absolute precision .,text with absolute precision .,0,30,0.0,0
+c04-156-03,171,sympathetic C O . Paul Daneman gave another,sympathetc C0 . Baul Sareman gase another,7,43,0.16279069767441862,6
+c04-160-05,171,the atmosphere of fog and mystery to great,the atmopphere of foy and systery to grcat,4,42,0.09523809523809523,4
+c04-156-04,171,first-class performance last night as a,first- class performance last night as a,1,39,0.02564102564102564,2
+c04-160-04,171,production by Michael Hayes . He captured,production by Wichacl Slayes . He captured,4,41,0.0975609756097561,2
+d06-020-09,173,the stronger we become .,the tronger we bcome .,2,24,0.08333333333333333,2
+c04-160-01,171,the imagination which asked the viewer to,the smagination wshich asteed the siosver to,8,41,0.1951219512195122,4
+c04-156-00,171,It was a splendid interpretation of the,It was a splondid intorpretation of that,4,39,0.10256410256410256,3
+c04-170-04,172,Britain was slipping behind ... .,Britain was slepping behind...,4,33,0.12121212121212122,4
+c04-156-01,171,"part . The rest of the cast were well chosen ,","part . The rist of the cast werse wuell choser ,",4,46,0.08695652173913043,4
+c04-160-00,171,The play was no more than a figment of,Tte play woas no more thon a figmont of,4,38,0.10526315789473684,4
+c04-156-05,171,wartime naval officer in the B B C's,wartime naral officer in the 89C's,5,36,0.1388888888888889,4
+c04-156-02,171,with James Maxwell making a fine job of the,with James cllaserell making a fire jot of the,8,43,0.18604651162790697,3
+c04-139-06,169,of Rhodesia and Nyasaland ( 10.30 p.m. ) .,"of thodes,a and nyasalonpd li0.30g.w. ) .",11,42,0.2619047619047619,5
+c04-144-06,170,essay on soldiering which stated that a fighting,cssay on soldiering which stated trt a fighting,3,48,0.0625,2
+d06-015-00,174,"A little more honesty , even if one refrains from going into","A little more honesty , cen if one rofiains from going into",4,60,0.06666666666666667,2
+d06-050-04,174,disturbed mind can bring the healthiest body to a sense,diturled mind can briny the healthicst body to a senar,6,55,0.10909090909090909,4
+d06-008-09,173,unnecessary its fears were .,bnxxrecevrary it fear were .,8,28,0.2857142857142857,3
+c04-160-06,171,effect . MORE than 100 viewers complained to,effect . MORE tham 100 sievers complained to,3,44,0.06818181818181818,2
+c04-144-03,170,"date . "" ACTOR Tom Courtenay was an outstanding","date . "" Acroe to coutenay was an autstonding",10,47,0.2127659574468085,4
+d06-050-05,174,"of fatigue . They wonder why they get no rest at night ,","of fatigue . They wonder why they pet no rest at night ,",1,56,0.017857142857142856,1
+c04-160-02,171,believe in a beautiful ghost . It would have been,beliose in a beautiful ghost . It woould have been,3,49,0.061224489795918366,2
+d06-030-00,174,Amen . MOST people would probably regard tiredness as a,twen . MO5T peple would prolably regard tirednen as a,7,55,0.12727272727272726,5
+d06-015-04,174,There are several instances where he seemed unable to go,There are several instances where ho seemed unatle togo,3,56,0.05357142857142857,4
+c04-165-08,172,to the European Common Market .,to the European Common Ularnet .,3,31,0.0967741935483871,1
+c06-083-07,174,at his most nauseating ) turns the palazzo into a luxury,at his most nauseating ) turns the palazto into a luxury,1,56,0.017857142857142856,1
+d01-052-05,177,which is most likely to have been the original,which is most likedy to have been the original,1,46,0.021739130434782608,1
+c04-134-03,169,She plays the possessive mother of a man whose hobby revolves,she plays the possessive wather o a wany whose Lobty rcrolws,12,61,0.19672131147540983,6
+d01-049-05,177,showing that such changes are part of a,showing that such changes are part of a,0,39,0.0,0
+c06-011-08,173,offering to drop by for a chat .,offarng to drop by for achat .,3,32,0.09375,3
+d06-050-01,174,until the mind got the necessary injection of a fresh - and an,until the mind got the necenary ingiction of a presh - and an,5,62,0.08064516129032258,3
+c06-083-06,174,after this annual idyll his major-domo ( Walter Slezak,after this arnual idyll his mgjor-domo ( Watter Slexak,4,54,0.07407407407407407,4
+c04-170-02,172,to make the strongest criticisms . He said,to make the strongest criticisms . He said,0,42,0.0,0
+d06-015-02,174,proper adjustment to life as it grows up . Let us look,proper adjustment to life ars it grows up . let us look,2,54,0.037037037037037035,2
+d06-082-04,174,be a little more orderly for we so frequently just muddle,be alitle more arderly for ve so frequenttly pust muddle,6,57,0.10526315789473684,6
+c04-144-01,170,the switch because of the topicality of African,the switch becausse of the ticality of African,3,47,0.06382978723404255,2
+d06-082-00,174,If we ever stopped to consider how much energy - and time -,if ve exer stopped to coneider how much enerpy- and time-,7,59,0.11864406779661017,8
+c04-170-00,172,Shelagh Delaney and Alan Sillitoe attacked,Shelagh Delaney and Alan Sillitoe attacked,0,42,0.0,0
+d01-052-06,177,wording . It is not possible to establish any one,wording . It isnot possible to establish any one,1,49,0.02040816326530612,2
+d01-052-02,177,Gospel represents the work of generations of,Gospel represents the work of generations of,0,44,0.0,0
+c04-150-06,170,"what he was - Potter , a frightened boy who had a","hat he was - Dtter , a frighteved by abo had a",7,49,0.14285714285714285,5
+c06-083-05,174,Lollobrigida . In the holiday seasonal months before and,Collokrigida . In the holiday seasonal months before and,2,56,0.03571428571428571,1
+d01-049-03,177,how this enlargement was effected nor has he,now this enlargement was effected nor has he,1,44,0.022727272727272728,1
+c04-150-04,170,"craggy face , and obstinate , baffled eyes . They stripped","cragsy fave , and chstivate , battled opes . They stripped",9,58,0.15517241379310345,5
+c04-144-05,170,first big T V part . The play was a brilliantly-written,fivst big TV pat . The play was a buillontly-witta,9,55,0.16363636363636364,5
+d06-030-02,174,partly true . Many people wake up tired of a morning and no,parttly tre . Many people wale uptied of a moring and no,6,59,0.1016949152542373,6
+d01-056-04,178,"verbs , and other parts of speech occurring","rerbs , and other parts of speech occuringg",3,43,0.06976744186046512,2
+d01-052-01,177,written in Greek . A modern text of the,written in Greck . Amodern text of the,2,39,0.05128205128205128,3
+d06-030-03,174,"amount of rest seems to make any difference . Sleep , to be","amount of rest seems to make any difference . Slep , to be",1,59,0.01694915254237288,1
+d06-015-03,174,"at Jesus . We do not , I think , see there a life without fear .","at fesus . We do not , I think , see there a life without fear.",2,64,0.03125,3
+c06-083-02,174,and Rock Hudson at the wheel of a shining silver Rolls-Royce .,and Rocke tudson at the wheel of a shining silre Rolls-Royce .,4,62,0.06451612903225806,3
+c04-144-07,170,man could only be regarded as a machine .,eran couldaly be regarded as a mocdive .,8,41,0.1951219512195122,4
+c06-083-04,174,September in his Italian villa and the company of Signorina,September in his Halion illa and the company of Sipnonha,8,59,0.13559322033898305,3
+d06-050-00,174,Nor is she necessarily being deceitful . She really did feel tired,Nor s she necessarity heing deceiffal . She realy did fel tired,7,66,0.10606060606060606,6
+d01-016-02,175,"plan and to the different public for which , or against which , the author wrote .","plon ond to te litterent public for autict , o ogainat autict , Hh aullor werske .",24,82,0.2926829268292683,11
+c04-139-03,169,"I T V have postponed Malcolm Muggeridge's "" Appointment with","ITV hove postpoged Malcolen Mnggeridges "" Appointment with",8,60,0.13333333333333333,7
+d01-052-00,177,THE Fourth Gospel was almost certainly,THE Fourth Gospel was almost certainly,0,38,0.0,0
+c06-083-01,174,"2e-and-nightie ensembles not too well designed for sleeping in ,","Ie-and-nightie ensembles nol too rell designed for sleeping in ,",3,64,0.046875,3
+d06-030-04,174,"effective , must be of that child-like quality which comes","effechive , must he of that child-lite qpuality which comes",4,58,0.06896551724137931,4
+d01-056-02,178,version of the text the Fourth Gospel is,version of the text the torth Crospe is,5,40,0.125,2
+d01-049-06,177,simple and coherent plan . To understand how,simple and coherent plan . To under stand how,1,44,0.022727272727272728,2
+d01-024-02,176,written entirely by one author before the,written entirely by one arithor before the,2,41,0.04878048780487805,1
+d06-050-03,174,with our mental state as with our physical exhaustion . A,with our mental state as with our physcical exhourstion . A,3,57,0.05263157894736842,2
+c04-139-04,169,"playwright Arnold Wesker . "" Instead , Muggeridge's appointment","playuright bryold wesker . "" Instead , Nuygeridge's appointuent",7,63,0.1111111111111111,5
+d06-020-05,173,"that , with Him , there is nothing that can","that  with tiru , there ir nothinng that oan",7,43,0.16279069767441862,5
+c04-150-00,170,"Potter screamed during an action , and was arrested . He","Potter screaeed desing an action , aud ws omested . He",8,56,0.14285714285714285,5
+c04-170-01,172,education . It was left to reporter Sevareid,edecation . It was left to reporter Sevareid,1,44,0.022727272727272728,1
+d06-082-01,174,we lose this way in the course of a day we would be,ve lose this way in the coure of a day ve vould be,4,51,0.0784313725490196,4
+d01-052-04,177,scripts of John and worked out the version,scripts of Jokn and worked out the version,1,42,0.023809523809523808,1
+d01-049-04,177,been able to explain the textual movements by,been alde to explain the textual movements by,2,45,0.044444444444444446,1
+d01-019-02,175,present state of the Gospel is the result of an accident-prone history . The,prent stal of He Gapet is the reoult ofon crcaident-prone histor . He,18,76,0.23684210526315788,10
+c06-011-07,173,other chums sniffing the wind and,other chems ssuiffinng the wind and,4,33,0.12121212121212122,2
+d01-052-03,177,scholars who have compared the many manu-,scholars who have compared the many mann-,1,41,0.024390243902439025,1
+d06-020-03,173,frightening possibilities and yet by facing,frightesing parribitities and yet by facing,5,43,0.11627906976744186,2
+d06-030-01,174,purely physical thing . The cure for which is sleep . This is only,purely physical thny . The cure for which is steep . This is only,3,66,0.045454545454545456,2
+d01-016-03,175,The third article excluded any allegorical interpretation of the Gospel .,sle third artich exdurded ony allegorcal inbeppretation of he bopd .,16,73,0.2191780821917808,8
+d01-049-01,177,"case is that , in common with all his colleagues ,","case is that , in common with all his calleagues ,",1,50,0.02,1
+d01-049-07,177,this is possible it is necessary to examine the,this is possible it is necessary to examine the,0,47,0.0,0
+d06-063-08,173,"months , even a Prime Minister could go to","mouths , even a Preere Mizsivter could go to",7,42,0.16666666666666666,3
+d01-056-03,178,"printed as just over 1,000 different nouns ,","pristed as jcst over , ,000 different ouns ,",5,44,0.11363636363636363,5
+d06-015-01,174,"too many details , would help many a child to make a","too many details , would help many a child to make a",0,52,0.0,0
+d06-008-01,173,"into themselves , so that they become","rBto themtetver , ro that they become",6,37,0.16216216216216217,3
+c04-139-00,169,They will be asked to comment on the design of everyday articles,They will be asked to commeyt on the design of everyday artides,3,64,0.046875,2
+c04-165-06,172,The film covered a wide aspect of the British,The film covered a wide aspect ofthe Britist,2,45,0.044444444444444446,3
+d06-063-06,173,"When news from the Continent took days ,","When newr frow thee Cutizent tok dayrs ,",8,40,0.2,6
+d01-016-01,175,the Synoptics can be reasonably solved by paying due regard to the time and,He Srroptios con be roasoratly solood by porping doe rggard to the time and,16,75,0.21333333333333335,8
+d01-049-02,177,"he has not , until now , been able to exhibit exactly","he has not , until now , been able to exhibit exactly",0,53,0.0,0
+d06-063-04,173,held a high and responsible office lived in,held a high and respousitle ofice Lived it,5,43,0.11627906976744186,4
+c04-150-02,170,"C O believed him . Courtenay played the part with a gawky ,","co believed Wwr . Courtenay ployed the part with a gawly ,",8,59,0.13559322033898305,5
+c06-011-06,173,"has rung a couple of times , calls from","has nung a cople of timues , calls from",3,39,0.07692307692307693,3
+c04-165-04,172,British personalities . Among them - Professor,British personalities . Among them-Professor,2,46,0.043478260869565216,3
+d06-020-02,173,the way to face life . To see all the latent,the way to face life . To see all the latent,0,44,0.0,0
+d06-046-06,173,veritable surge of energy . Many a girl who,veritable ourge of energy . Many a girl wko,2,43,0.046511627906976744,2
+d06-008-05,173,reaped at forty or fifty . Far better to,reaped at #orty or fiffty . For beer #,7,40,0.175,5
+d06-082-03,174,"become too pernickety . Nevertheless , we could all probably","he come too pernichety . Nevertheless , we could all prodably",4,60,0.06666666666666667,4
+d06-008-06,173,agree with a child that a particular,agr with a child that a particetar,4,36,0.1111111111111111,2
+d01-019-00,175,There is a whole group of theories which attempt to explain the problems of the,there is a utole grop ot Hleoriec aukict attempt to epplair He prablems otte,20,79,0.25316455696202533,11
+c04-139-05,169,will be with Sir Roy Welensky the Premier of the Federation,will be with Sir Roy welesysty the Premsier of the fr der ation,9,59,0.15254237288135594,5
+d01-019-05,175,"could of the chaos by placing the fragments , or sheets , or pages , in order .","coull ot te choa by ploaing He frgmenbs , or shooks , or poges , in orabr.",18,79,0.22784810126582278,11
+d06-046-05,173,"refer to something you like doing , bring a","refer to voucthing you like doing , borinng a",5,43,0.11627906976744186,2
+d06-008-07,173,"situation is frightening , and then to face","situation ir frightening , and then to face",1,43,0.023255813953488372,1
+c04-170-03,172,"that in the race of the modern nations ,","that in the reace of the modern nations,",2,40,0.05,3
+d06-063-05,173,far greater simplicity than their successors .,far greater simplicity than therr Euccesvors .,3,46,0.06521739130434782,2
+d06-046-02,173,bring on an almost immediate feeling of,boring on an aluroxt rxsxurediate feakinng of,13,39,0.3333333333333333,4
+d01-056-06,178,forms . There are other texts which could,"forns , There are other texts which could",2,41,0.04878048780487805,2
+d06-063-09,173,sleep in blissful ignorance of what might,vleep in blissoful ignorance of what wsight,4,41,0.0975609756097561,3
+c06-083-03,174,Mr. Hudson is an American millionaire who spends each,Mr. Hudson is an American millionaire who spends each,0,53,0.0,0
+d06-063-02,173,"the village , it was not difficult for anybody","the village , it was eot difficult for anybody",1,46,0.021739130434782608,1
+d01-024-00,176,Most of those who expound a theory of textual,Most of those who expound a theary of tetnal,3,45,0.06666666666666667,2
+d06-020-04,173,them and knowing God is with us and,thee and knowinng Ged is wsith eas and,6,35,0.17142857142857143,5
+c04-165-02,172,strike . It showed Britain today through the eyes,strine . It showed Britain today through the eyes,1,49,0.02040816326530612,1
+d06-050-02,174,"attractive - interest ! Tiredness has , therefore , as much to do","attrachre-interest ! Tiredness has , thereforl , as much to do",6,65,0.09230769230769231,4
+c06-011-00,173,ALSO present is a London journalist who,A200 prasent i a London jouruakist who,7,39,0.1794871794871795,4
+d01-016-00,175,The second said that the problems which arise from the comparisons with,the second said Hat the problemes which arise fron th comparisons witt,7,71,0.09859154929577464,6
+d06-008-02,173,unable to speak about it to anybody and,unable t speak about it t anybody annd,3,39,0.07692307692307693,3
+d01-019-03,175,"original was written on a roll , or codex , which fell into disorder or was","orginorl ooc coritten on a roll , or codex , wuhiot fell into disordror wens",15,75,0.2,7
+d06-008-04,173,the harvest of which may still be being,the hanvert of wshrich urny stil b bing,10,39,0.2564102564102564,6
+d01-019-04,175,"accidentally damaged . An editor , who was not the author , made what he","arccidentully damaged . An editor , wto wvs nat teaattor , mad what he",10,72,0.1388888888888889,7
+c04-150-03,170,Northern defiance . The cameras played continuously on his,Noutlem defiame The caeveras played coutinnously ou his,13,58,0.22413793103448276,6
+c04-165-03,172,"of an American T V reporter , Eric Sevareid , and","of an American TY reporter , Eric Sevareid s and",3,49,0.061224489795918366,3
+c04-139-01,169,such as a chair and a motor-car . The idea is to see what happens when,such as a chalr ayd a mofor-car . The idea is to see what happens whey,4,70,0.05714285714285714,4
+d06-046-00,173,"Even more simply , test your own reactions","Even mar #imply , test your own reactiour",5,42,0.11904761904761904,3
+c06-011-04,173,and who is now being pluckily convivial,and who ir 4ow beinng pluckily covivial,4,39,0.10256410256410256,4
+d06-020-07,173,has something important to do with our,ha sourcthing ixuprtaut to do wsith our,9,38,0.23684210526315788,4
+d06-046-09,173,her boy friend calls and go for a long walk .,her boy friend calls and go for along walk .,1,45,0.022222222222222223,2
+c06-011-05,173,to fight off the frustration . The telephone,to fight of the frustration . The telephoue,2,44,0.045454545454545456,2
+d06-008-08,173,it together until the child can see how,it tagether uutit the child can ree how,4,39,0.10256410256410256,3
+c06-011-02,173,to talk to the author of Borstal Boy and,to talk to the anthor of Ronstal #oy and,4,40,0.1,3
+d06-008-00,173,To ridicule them only pushes them farther,To ridicule theese only purher theee farther,7,41,0.17073170731707318,3
+d01-056-00,178,The most convenient one for the authors,The nost convenient one for the authors,1,39,0.02564102564102564,1
+d06-020-08,173,"lives and that the nearer we get to Him ,","liver and that the hearer ee get to HiTe ,",5,41,0.12195121951219512,4
+d06-063-07,173,"from America weeks , from the Far East ,","from Amenca weeks , frou the Far Eavt ,",4,40,0.1,3
+d06-020-00,173,In Gethsemane He prayed that the cup,In Eeth Pemsane He prayed that the cp,5,36,0.1388888888888889,3
+d06-046-03,173,tiredness - such as when your wife mentions,tireduers - such a0 when your wife uxcntion,7,43,0.16279069767441862,3
+c06-011-03,173,"The Hostage about his new work , if any ,","The Astage about hir hen work , if any ,",5,41,0.12195121951219512,3
+d06-020-01,173,should pass from Him . Jesus shows us,should paur frave tre . fesnr shows us,11,37,0.2972972972972973,4
+d06-046-08,173,up with no apparent tiredness at all when,eyp with ho appreut tiredners at al when,7,41,0.17073170731707318,5
+d06-063-00,173,"In the days when most people were born ,","Iny the days whee mast pele were bern ,",6,40,0.15,5
+d06-020-06,173,"finally defeat us . More than that , that God","fiuaally defeat w . More than that , that Ged",5,45,0.1111111111111111,3
+d06-063-03,173,to live a day at a time . Even those who,# live a dayy at a tiurc . Ewan thee who,10,40,0.25,5
+d06-008-03,173,"the seeds of any amount of trouble are sown ,","the seeds of any amount of trouke arcrown ,",5,45,0.1111111111111111,3
+c04-150-01,170,claimed he had seen a vision of God - only the padre and his,clrcered helad seeny a vision of God-ouly the padre ceed his,13,60,0.21666666666666667,8
+d01-056-01,178,has been the text of A. Souter . In this,has been the fest of f. Souter . In thi's,4,40,0.1,3
+d01-024-01,176,dislocation take it for granted that the Gospel was,dislocation take it for grauted that the Gospel was,1,51,0.0196078431372549,1
+c04-139-02,169,parts of the mind not normally available without hypnosis are used .,parts of the mind not norpurally available without hypyosis are used .,4,68,0.058823529411764705,2
+d01-024-04,176,to suppose that the original book had been,to suppose that the original book had been,0,42,0.0,0
+d01-024-05,176,revised even before the upheaval . The ingenuity,revised even before the upheaval . Theingennity,2,48,0.041666666666666664,2
+d01-024-06,176,of the theories is impressive and is the best,of the theories is impressive and is the best,0,45,0.0,0
+d06-046-01,173,to different situations . There are some which,t different Aitation . There are roure which,7,46,0.15217391304347827,3
+d01-019-01,175,Fourth Gospel by explanations based on assumed textual dislocations . The,Fourtl bospel by explonartions bosod on asraumed fextual tistocations . He,13,73,0.1780821917808219,8
+c04-116-03,168,""" My September Love , "" the big David Whitfield hit of 1956 .","""tly Septemioer Love """" , the big Dovid whibpield hit op 1956.",13,61,0.21311475409836064,10
+d01-024-03,176,disturbance took place but a few leave it open,disturbonce took place but a few leave it open,1,46,0.021739130434782608,1
+c04-110-01,168,"assuredness "" Bella Bella Marie "" ( Parlophone ) , a lively song that changes tempo mid-way .","assuredness "" Bella Bella Harie "" Clarlophone) , a lively song that chonges tempo midway .",7,93,0.07526881720430108,6
+d06-063-01,173,lived and died within the boundaries of,Livd and adied uithin the boundarles of,5,39,0.1282051282051282,4
+c06-011-01,173,arrived two hours earlier by appointment,arived two hounp earlier #y appertatwent,9,40,0.225,4
+c04-144-02,170,affairs . The Wesker interview will be seen at a later,orffairs . The vesker iuteriew will be seen at a later,5,54,0.09259259259259259,3
+c04-116-00,168,He is also a director of a couple of garages . And he finds time as well to be a lyric,He is also a director of a couple of garages . Ano he pinds time as well to be a lysic,3,86,0.03488372093023256,3
+c04-116-02,168,"Tolch , as he is known in Tin Pan Alley , likes songs with a month in the title . He wrote","Tolch , as he is unown in Tin Pan alley , lines songs with a month in the title . He wrote",3,90,0.03333333333333333,3
+c04-116-01,168,"writer . He writes with Tolchard Evans , composer of "" Lady of Spain "" and other big hits .","writer . He writes with Tolchard Evons , composer of "" Lady of Soin"""" and other big hits .",4,91,0.04395604395604396,3
+c04-110-03,168,"CHRIS CHARLES , 39 , who lives in Stockton-on-Tees , is an accountant .","CHRIS CHARLES, 39 , who lives in Stocuton-on-Tees , is an accocemlant.",7,71,0.09859154929577464,5
+d04-066-09,191,them without visionary power .,them without visionary power .,0,30,0.0,0
+d04-032-05,187,They make us the Altar for God to emit,They wake us the tltar for God to eyit,3,38,0.07894736842105263,3
+d04-012-02,185,"word "" SHAMIR "" means guarded or preser-","ord "" SHnMlR ' means guorded or preser .",7,40,0.175,6
+d04-037-02,187,"diligently unto my commandments , which I command",dilrgeytly uyto ry couppaybyeyts wrich I comppayd,17,49,0.3469387755102041,7
+d04-032-07,187,"language . The Shamir is the "" seventh "" and",layguage . The sharpir is the  seveth' ayd,9,44,0.20454545454545456,6
+d04-032-06,187,the Light which can be read in every,the Light which cay be read iy every,2,36,0.05555555555555555,2
+d04-016-02,185,a man is the Shamir that guards him-,a mon is the Stomr that guords tim-.,7,36,0.19444444444444445,4
+d04-032-10,187,"Sabbath , real peace to the whole world .","Sabbath , real peace to the whole wored .",1,41,0.024390243902439025,1
+d04-032-08,187,"most important creature , that was created on","yost isgportayt creature , that was croated ay",7,45,0.15555555555555556,4
+d04-032-04,187,a deep impression on our feelings and senses .,a deep imppressioy oy our fealings ayd sayses .,7,46,0.15217391304347827,5
+d04-016-03,185,self against all the irrelevant pleasures .,self against ull the irrelevent pleasures .,2,43,0.046511627906976744,2
+d04-012-04,185,"regards himself as insignificant , as the","regords himself as insignificont , ss the",3,41,0.07317073170731707,3
+d04-032-00,187,"The Shamir's daily life writes the Decalogue ,","The Shamyir's daily life writes the Decatogue ,",2,46,0.043478260869565216,2
+d04-066-07,191,to the children any more diligently and the,to the children any more diligently and the,0,43,0.0,0
+d04-066-08,191,children will grasp now what will befall,children will grasp now wheat will befall,1,40,0.025,1
+d04-012-05,185,"prayer says : "" What am I ? A worm "" , he","prasjer says . '"" What om I ? A worm' he",9,41,0.21951219512195122,7
+d04-037-03,187,"you this day , to love the Lord your God , and to","por this day , to love the Lord your God , ayd to",3,49,0.061224489795918366,2
+d04-066-06,191,"ne through the mill , we need not teach them","me through the will , we need not teach them",2,44,0.045454545454545456,2
+d01-123-02,181,"sending out his Gospel lacking the ending ,","sending out his gospel lacking the ending ,",1,43,0.023255813953488372,1
+d04-071-01,192,door posts of the house and upon the gates .,door posts of tve wouse and uporr the gotes .,5,44,0.11363636363636363,4
+d03-117-01,183,orchards to the vital question of water,orolands to tho vitat gurosiion of cotor,12,39,0.3076923076923077,5
+d03-117-08,183,reservoirs for water inside the town .,vesrloirs for water inside Mr Soun .,8,38,0.21052631578947367,3
+d01-118-06,181,"the roll , a sheet could easily be glued on .","the roll , a sheet could easily be glued on .",0,45,0.0,0
+d04-032-01,187,"which is written on two plates , the hard facts","wnich is writtey ay two plates , the hard facts",4,47,0.0851063829787234,3
+d03-117-00,183,A natural transition from gardens and,a natwwal transition from gandeng and,5,37,0.13513513513513514,3
+d04-071-03,192,"days of your children in the land , which","days of yaur chitdven in tle lemd , which",6,41,0.14634146341463414,4
+d03-112-07,182,The word is used in the singular,Tha word is used in the singulat,2,32,0.0625,2
+d03-112-06,182,no happier than Adam was !,no tappier than adarn war of,7,26,0.2692307692307692,4
+d04-037-04,187,serve Him with all your heart and with all,sewe Hing with all your heart ayd with all,5,42,0.11904761904761904,3
+d04-066-00,191,And the sequence in the text is different than,And the sequence in the text is different than,0,46,0.0,0
+d01-118-04,181,"writing , but any papyrus left unused at the","writing , but any papymus left unused at the",1,44,0.022727272727272728,1
+d04-071-02,192,""" That your days may be multiplied and the",""" T hat yoer days many be wvultiplied aad the",6,42,0.14285714285714285,6
+d03-117-05,183,"construction in lines 9 , 23-25 of the Moabite Stone ,","cmot, utlon in liss I 19r159ftler Nocdoite fanre ,",29,54,0.5370370370370371,10
+d03-117-03,183,enlarged to become reservoirs or cisterns in,entomgsd to bocoms veveruvims or ciplemna in,15,44,0.3409090909090909,4
+d03-117-02,183,supply . The pools are probably natural springs,supply . Thepos cue protoabsly nslurat yprings,12,47,0.2553191489361702,6
+d04-066-04,191,"bind them to have the vision and then "" And 1ye","bind them to have the vision aud then """" And bye",3,47,0.06382978723404255,3
+d01-118-01,181,might be bulky . It is sometimes possible to tell,might be bulky . It is sometimes possible to ell,1,49,0.02040816326530612,1
+e01-055-02,181,"complete with heavy crochet antimacassars , mantel-","complete with heavy crochet antimacassars , mantel-",0,51,0.0,0
+d03-112-01,182,VINEYARDS ( 1 Kings 4.25 ; S. of Sol. 8.11 ) .,MNEUAK0S I I tings 4.25;5. of 1ot. 5.1 ),17,46,0.3695652173913043,10
+d04-012-03,185,"ved . Therefore , the real man , who","sed . There fore , the real mun , who",3,36,0.08333333333333333,4
+d01-123-07,181,"over the binding , or the whole codex rebound .","over the binding , or the whole codex rebouand .",1,47,0.02127659574468085,1
+e01-055-03,181,piece covers with a fringing of clumsy bobbles and,pice covers with a fringing of clumsy bobbles and,1,50,0.02,1
+d03-112-04,182,is derived . Qoheleth has a second,"is derived . Jotelett, has a second",4,34,0.11764705882352941,1
+d04-012-01,185,personal name ( Git. 68a ) . The Hebrew,personal name ( Git . G8a ) . The Itebrew,4,39,0.10256410256410256,4
+e01-055-09,181,has even stepped into the field of high fashion .,has even stepped into the field of high fashion .,0,49,0.0,0
+e01-055-08,181,"trends . Crochet today has a variety of uses , and","trends . Crochet today has a variaty of uses , and",1,50,0.02,1
+e01-055-00,181,One can remember with horror the pictures of the,One can remember with horor the pictures of the,1,48,0.020833333333333332,1
+d04-028-05,186,filled with the knowledge of the Glory of the,Filled with the Inowledge of the Glory of the,2,45,0.044444444444444446,2
+d01-123-05,181,"in the case of the single-sheet quire , an extra","in the case of the single-sheet quire , an extra",0,48,0.0,0
+e01-055-07,181,revived with designs suitable for contemporary,revived with designs suitable for contemporary,0,46,0.0,0
+d01-060-04,178,"taken in Adultery , and this accounts","talen In Itdultery , and this accants",6,37,0.16216216216216217,4
+d01-080-03,179,it is now used to mark a paragraph ending . Frequently,it is now wed to mark a poragraph erding . Frequnrtly,6,54,0.1111111111111111,4
+d01-123-04,181,The codex form was not so accommodating . Even,The codex form was not so accommodating . Even,0,46,0.0,0
+d01-123-06,181,sheet glued on might have to be gummed on,sheet glud on might have to be gummed on,1,41,0.024390243902439025,1
+e01-055-01,181,overcrowded and over-embellished drawing-rooms,overcrowded and over-embellished drawing-rooms,0,46,0.0,0
+e01-055-05,181,after the Victorian period that designers realised,after the Nvictorian period that designers realised,2,50,0.04,1
+d01-118-03,181,a roll or a codex . Rolls were prepared for,a roll or a codex . Rolls were prepared for,0,43,0.0,0
+d01-118-02,181,whether or not a particular text was written on,whether or not a partiouular text was written on,2,47,0.0425531914893617,1
+d01-085-01,179,the original of the Gospel would be unmarked . The,the onginal ot the aospel would be unmuorleed . Tne,9,50,0.18,5
+d01-060-05,178,"for 178 words out of 279 , which is","For 1 78 words cut of 2758 , which is",5,35,0.14285714285714285,5
+d01-080-04,179,paragraphos markings were omitted . C. H. Roberts is of,poragrapdes workings were ouited . CHt. Rdeits 1s At,16,55,0.2909090909090909,8
+d01-060-00,178,At first sight the difference between,At firsst sight the lifferey ce befueen,6,37,0.16216216216216217,4
+d04-008-04,184,"is the stylus used by Moses , and this stylus is described","s the stylus wsed by Moses , and this stylus is described",2,58,0.034482758620689655,2
+e01-055-06,181,"the potentialities of the craft , and crochet was","the potentialities of the oraft , and crocket was",2,49,0.04081632653061224,2
+d01-123-01,181,"cannot think of an author , Mark for example ,","cannot think of an author , NNark for ex ample ,",3,46,0.06521739130434782,3
+d01-118-00,181,Against these advantages the codex was fragile and,Against these adventages the codex was fragile and,1,50,0.02,1
+d01-060-08,178,The omission or inclusion of this paragraph,The onicsion or inlesion of this parggraph,5,43,0.11627906976744186,3
+d04-005-00,184,"According to the legend , Solomon had asked the","According to the legend , Solomon had asked the",0,47,0.0,0
+d01-123-03,181,while one whole side of his roll was unused .,while one whole side of his roll was unused .,0,45,0.0,0
+d01-118-05,181,end could be cut off . If the text was longer than,end could be cuut off . If the text was longer than,1,50,0.02,1
+d04-028-00,186,""" For the stone shall cry out of the wall "" , like",""" For the stone shall cry out of the wall's , eike",3,50,0.06,3
+d01-080-00,179,"The bar was the commonest marking , but others","The bor was the commonest morteing , but Others",5,46,0.10869565217391304,3
+d04-021-04,186,"beginning . It is "" the stone , which the builders","begiming . It is sthe stone , which the builders",4,50,0.08,3
+d04-012-07,185,"the Shmah , loves the Lord God with","the stmah , loves the Lord God with",2,35,0.05714285714285714,1
+d01-085-02,179,"original of the Gospel , whether written on a roll or codex ,","orginal ofthe aospel , whether written on a roll or codex ,",3,61,0.04918032786885246,4
+d04-005-06,184,"the Paradise , the only place where the Shamir","the Paradise , the only lace where the Shamir",1,46,0.021739130434782608,1
+d01-080-05,179,the opinion that in the original of the Fourth Gospel,the opinion that in the original of the FOwth aospel,4,53,0.07547169811320754,2
+e01-055-04,181,numerous other crocheted pieces . It was some years,mumerous other crocheted pieces . It was some yrars,2,51,0.0392156862745098,2
+d04-028-04,186,"through the Shamir : "" That the earth shall be","through the Showir : "" Chat the earth shall be",3,46,0.06521739130434782,2
+d01-056-07,178,"have been used , and ( as shown in Table 1 )","have been osed , and ( as shown i. Table) )",4,44,0.09090909090909091,4
+d04-016-04,185,Such a Shamir possesses the real acid,such a shomir posserses the real anid,5,37,0.13513513513513514,4
+d03-112-02,182,"The word is a Persian loan-word ,","The word is a Persian loan- word ,",1,33,0.030303030303030304,2
+d01-060-03,178,"the paragraph 7.53-8.11 , the Woman","the paragraph 7. 535. 1/ , the woman",6,35,0.17142857142857143,4
+d01-056-08,178,it is not a matter of the greatest importance,if is not a natte of the grcatest inportarce,6,45,0.13333333333333333,4
+d01-104-02,180,the elder Pliny tells of the use of papyrus in roll-making .,the elder Pliny tells of the ure of popyrus in roll-making .,2,60,0.03333333333333333,2
+d01-080-02,179,"bar , and there are cases where spacing is used as","bar , and there are cases where spacing is used aAs",1,50,0.02,1
+d04-008-05,184,as a very precious diamond-stone and very adamant .,as a veng preciow diamond-stome and verg adamaet,9,51,0.17647058823529413,6
+d04-016-07,185,us earthly creatures to build an Altar,as earthly creatures to buld an Altar,2,38,0.05263157894736842,2
+d01-085-05,179,manuscripts . A common size of column would hold,Wcnuscripts . A common sige of column would udd,6,48,0.125,3
+d04-005-03,184,"Shamir had not been placed under his charge , as","Shamir had not been placed under his charge , as",0,48,0.0,0
+d03-112-03,182,"pairi-deaza , from which our word paradise","pairi-degga , from whict our word paradise",3,42,0.07142857142857142,2
+d04-050-04,189,"for himself only , instead of all to help to gather your","toc himselt only , instead of all to help to gather your",3,56,0.05357142857142857,2
+d04-071-00,192,And we will nail the Divine Law on the,Ard we will ravl the Djvine faw on the,5,38,0.13157894736842105,4
+d01-080-06,179,"some markings would be used , although which , it is","some warleings would 12 1sed , ag whid y it is",15,52,0.28846153846153844,6
+d04-012-00,185,The word Shamir was used as a,The word Shamir was used as a,0,29,0.0,0
+d03-112-05,182,paradise at his disposal but he is,paradise at ti diporal but he is,4,34,0.11764705882352941,2
+d04-005-05,184,"brought the Shamir to Solomon from Eden ,",brough the Sharsis to Solomon from Eolen,8,41,0.1951219512195122,4
+d04-050-03,189,"gratify selfish aims , then each man will gather-in","grafity selfish aims , then each nan will gathet-in",4,51,0.0784313725490196,3
+d04-050-00,189,"They will not work in union . If physical power , spiritual power","They will not work in union . if physical power , spiritual pover",2,65,0.03076923076923077,2
+d01-123-00,181,"The verso of the roll was blank , and one","The verso of the roll was blauk , and one",1,41,0.024390243902439025,1
+d04-050-02,189,selfish and think only of one's personal advantage to,Seltish and think only of one's personal advantageto,3,53,0.05660377358490566,3
+d04-016-08,185,for God to come nearer to God .,for God to come nearer to God .,0,31,0.0,0
+d01-060-09,178,is a matter of editorial decision rather,i's a natfer of editional decision pathe,8,40,0.2,4
+d03-117-07,183,in it the reservoir ... and I made both the,in if thee Deraereoiy .. . And Imalle bath the,13,43,0.3023255813953488,8
+d01-085-03,179,"whether paragraphed or not , would be laid out in","Whether parogrophed ormot , would be laid Out in",6,49,0.12244897959183673,5
+d03-112-08,182,in Neh. 2.8 and S. of Sol. 4.13 .,in ett. . 2.f and 1. of 1ol . A. 13.,12,33,0.36363636363636365,8
+d03-112-00,182,Close to the building projects would be the,Core to tha bailding projects would be the.,5,43,0.11627906976744186,4
+d01-060-02,178,large . But the British text includes,large . But the Brtish fext incleles,4,37,0.10810810810810811,3
+d04-028-02,186,"creak in answer "" "" if the roof of our security is","creak in answer"" s if the roof of out security is",3,50,0.06,4
+d01-104-07,180,sheets were bound together down one edge much as,sheets were bomd together down ome edge much as,3,48,0.0625,2
+d04-062-01,190,your heart and with all your soul and with all your might,yout heart and with oll your soul and with al youc nigut,6,57,0.10526315789473684,5
+d01-104-03,180,As Pliny was killed in the eruption of Vesuvius which,As Pliny was killed in the eruption of vesuvins which,2,53,0.03773584905660377,1
+d04-058-00,190,And you serve Mammon and God . And you cannot serve,And you serve Nanmon and God . And you cannot secve,3,51,0.058823529411764705,2
+d04-012-06,185,is the Shamir and such a man fulfils,is the Shomir ond such o mon fulfls,5,36,0.1388888888888889,5
+d04-005-02,184,the Shamir and Ashmodeus told him that the,the shamir and Ashmodeus told hisn that the,3,42,0.07142857142857142,2
+d04-050-01,189,"and visionary power is not united , man will remain in his heart","and visionary pover is not united , man willremorin in his heatt",5,64,0.078125,4
+d01-104-01,180,"ecclesiastical circles . In his Natural History , 13 . 11-12 ,","ecdesiastical circles . In wis Natural History , 13.11.12 ,",6,62,0.0967741935483871,5
+d01-060-07,178,"of Souter's text and the 15,416 of Nestle's .","of Souter's lext and the 15,416 of ivestle's .",3,45,0.06666666666666667,2
+d01-060-06,178,"the difference between the 15,695 words","the difference betueen the 15,6855words",3,39,0.07692307692307693,3
+d03-117-06,183,which read : And I built Baal-meon and made,"chid , mad . . And I uit Bal- meon and mad",14,43,0.32558139534883723,9
+d04-062-00,190,For without the vision to serve the Lord your God with all,For without the vision to setve the tord your 6od with all,3,58,0.05172413793103448,3
+d01-098-05,180,"was generally a single-sided form of book , and it was not","was generally a single-sided form of book , and it was not",0,58,0.0,0
+d01-104-05,180,information is contemporaneous with the New Testament .,information is catemporaneous with the New Testamet .,3,55,0.05454545454545454,2
+d01-080-01,179,were also used . Dots sometimes served in place of the,were also used . Nots sometimer served in place ofthe,3,54,0.05555555555555555,4
+d04-008-01,184,"a sanctuary , and only some rare birds know","a sanctuary , and only some rabe birds Unou",3,43,0.06976744186046512,2
+d01-104-00,180,This last objection might have had some weight in,This last objection wight have hod some weight in,2,49,0.04081632653061224,2
+d04-008-03,184,and the Seraphim . We are also told that the Shamir,and the Seraptio . We are also told that the Shamin,3,51,0.058823529411764705,2
+d01-085-04,179,columns . This is the invariable practice of ancient,colluuns . This is the Unvariuble prachice of cncient,6,52,0.11538461538461539,4
+d04-047-03,188,problems . Hence says Rabbi Simeon ben,problems . Hence says Rabb 's Simeon ben,3,38,0.07894736842105263,2
+d01-104-04,180,"overwhelmed Herculaneum and Pompeii in A.D. 79 , his","overwhelmed Herculanenm and Rompein in AD. 79 , his",4,52,0.07692307692307693,3
+d01-098-02,180,a simple and serviceable book . It was robust - the number,a simple and serviceable book . It was robust- the number,1,58,0.017241379310344827,2
+d04-047-00,188,Under such conditions without putting your,Under such conditions without putting your,0,42,0.0,0
+d01-098-04,180,this - and it was easily stored . It had two disadvantages . It,this - and it was casily stored . It hed two disadvantuges . It,3,63,0.047619047619047616,3
+d01-060-01,178,Souter and the other texts is rather,Soufer and the ofher fexts is jather,4,36,0.1111111111111111,4
+d01-098-00,180,The edge of this sheet was attached to a wooden dowel,he edge of this sheet was affached to a wooden dowel,3,53,0.05660377358490566,2
+d04-047-07,188,the work will have to be done by each,Ahe work wilt have to be done by each,2,37,0.05405405405405406,2
+d04-053-03,188,coming for the people in need . They will,coming for the people in need . They wis1,2,41,0.04878048780487805,1
+d04-053-06,188,"eat and be full but : "" Take heed to yourself ,","eat and be full but : "" Take hered to yourself ,",1,47,0.02127659574468085,1
+d04-008-00,184,The Talmud describes that the Shamir lives in,The Talmud describes that the Shamip lives in,1,45,0.022222222222222223,1
+d04-053-05,188,our duty ) . Of course the individual will,"our duty ) , of course the individual will",2,42,0.047619047619047616,2
+d04-062-02,190,"the problem of life cannot be solved . "" Therefore shall 1ye lay","the peoblem of life caunot be solvred . "" Therefore shall bye lay",4,64,0.0625,4
+d04-047-06,188,"Lord God with all their visionary power ,","Lo5d Cod with all their visionary power ,",2,41,0.04878048780487805,2
+d04-021-06,186,"of the corner "" . ( Ps. 118 , 22 . ) And the stone shall","of the cormerss. ( Ps. 118, a9) And the stone shall",10,56,0.17857142857142858,8
+d01-098-03,180,which have survived the centuries is ample evidence of,wlich have survived the centuries is auple evidence of,2,54,0.037037037037037035,2
+d04-053-02,188,midst of plenty . Help will not be easily forth-,midst of plenty . Hr1p will not be easily fortd-,3,48,0.0625,2
+d01-104-06,180,The other form of book was the codex . In this the,The other form of bool was the codex . In this the,1,50,0.02,1
+d04-021-02,186,"diamond that incises the hardest rock , the hardest","diamond that incises the hardest rock , the hardest",0,51,0.0,0
+d04-047-01,188,mind together we cannot solve the further,mind together we cannot solre the further,1,41,0.024390243902439025,1
+d04-053-09,188,"the yourself is thy greatest enemy , the self-","the yourself in they greatest emrery , the self-",5,46,0.10869565217391304,3
+d04-058-05,190,yield not her fruit and lest 1ye perish quickly from off the,"y,eld not her Fmit ad lost 8ye petiesh qurckly feon off the",12,60,0.2,8
+d04-008-02,184,"the existence of it . These birds are , the Cherubim","the existence of it . These birds are , the Cherubim",0,52,0.0,0
+d04-047-02,188,"summons of destiny , to solve the economic","summons of destinyy , to solve the economic",1,42,0.023809523809523808,1
+d04-047-05,188,"the wish of the Lord , failing to serve the","the wish of the Lord , faling to serre the",2,43,0.046511627906976744,2
+d04-021-03,186,facts . And these creatures existed from the,facts . And these creatures existed from the,0,44,0.0,0
+d04-021-05,186,"refused , but it is to become the head-stone","refused , but it is to become the head-stone",0,44,0.0,0
+d04-053-07,188,"that your heart be not deceived , and 1ye turn","that your heart be not deceired , and 1ye tern",2,46,0.043478260869565216,2
+d04-047-04,188,"Jochai ( Tanis 6a ) "" if Israel does not fulfil","JoChai( Tanis 6a )"" "" if I3rael does not furlfurl",7,47,0.14893617021276595,5
+d04-021-01,186,books are readable . This Shamir is indeed a rare,bouks are readable . This Shamir in indeed a satte,5,49,0.10204081632653061,3
+d04-021-00,186,The action of the Shamir writes books and their,The actionn of the shomir writes books ond their,4,47,0.0851063829787234,3
+d04-053-04,188,think of the animals first ( which is of course,thinlte of the animals first( which is of courst#,6,47,0.1276595744680851,4
+f04-093-09,193,"walking arm in arm . ""","walkiny arm in armo""",4,22,0.18181818181818182,4
+f04-096-07,193,one from Victoria and changing,one from Viatoria and chonging,2,30,0.06666666666666667,2
+d04-075-07,192,"story , which is also in the Hagadah that","story , which is also in the tagasdal trat",4,41,0.0975609756097561,2
+d05-013-02,200,They objected to the word Confirmation . So the phrase,ty sjulis t In woris bonfimclion. S the pwrare,24,54,0.4444444444444444,9
+d05-013-03,200,' or the laying on of hands upon children baptized and,or the laging on of homis upon clloren bgtid and,13,54,0.24074074074074073,5
+d05-030-08,199,was necessarily a menace .,was necerarily a menace .,2,26,0.07692307692307693,1
+d04-075-03,192,"called "" the going-out of the land of","called "" the goiny-out of the loud of",3,37,0.08108108108108109,2
+d04-081-08,193,with the fringes ( the tsitsits ) .,with the fringes ( the titsits ) .,1,35,0.02857142857142857,1
+d04-075-06,192,only in the morning . And the Talmud tells a,ouly in the moring . At the Taland tells a,6,44,0.13636363636363635,4
+d04-081-06,193,should remember the Great,should remember the Great,0,25,0.0,0
+d04-071-04,192,"the Lord swear unto your father to give them ,","the Lord swearr wato your fattor to gire them ,",6,46,0.13043478260869565,4
+d04-075-08,192,"Rabbi Eleasar ben Assarja said , "" I am","Rabbi Eleasar ben Assarja saed , "" I awu",3,39,0.07692307692307693,2
+f04-096-09,193,that they had still been together at,that they hrod still been together at,2,36,0.05555555555555555,1
+d05-025-01,199,forty and had written Hamlet two years,forty and had written Hamlet two years,0,38,0.0,0
+d04-075-09,192,nearly seventy and I had not succeeded that,neauly serenty and I had not succeeded that,2,43,0.046511627906976744,2
+d05-025-04,199,"Charles , in whose reign came the Scottish","Charles , in whose reign came the Scottish",0,42,0.0,0
+d04-081-03,193,( Berochoth . ) And the Rabbis thought,( Berochath ) And the Rablis thought,4,38,0.10526315789473684,3
+d04-081-05,193,"Shmah "" to be willing to hear , "" we","Shman "" to be vialling to hear , "" we",3,36,0.08333333333333333,2
+f04-100-08,193,couple struggling in a first-class,couple struggling in a first-class,0,34,0.0,0
+f04-096-02,193,same couple sitting close together in,some couple sitting close together in,1,37,0.02702702702702703,1
+d05-025-05,199,Prayer Book in 1637 . Significantly this made,Prayer Book in 1837. Significantly thies made,3,45,0.06666666666666667,3
+d04-101-05,195,11 ) . That gives us freedom from want .,anl . Cnad given us freedom yrom wout .,11,40,0.275,6
+d05-025-08,199,important Prayer Books in the Anglican,Important frayor Bookes in the Anglican,4,38,0.10526315789473684,3
+d04-081-02,193,"1thy life means even at night-time . ""","Ithy life meons even at night-time . """,2,38,0.05263157894736842,2
+f04-093-07,193,"like the photograph shown him , with","like the phetogroph shown bim , with",3,36,0.08333333333333333,2
+d05-040-04,201,"altars and not any broken down , transportable","allars and not any Lroler down , Eransparlalle",8,46,0.17391304347826086,3
+d04-081-01,193,means in the day-time ; all the days of,neons in the doy-time ; all the day of,4,39,0.10256410256410256,3
+d05-030-05,199,first public acts was a hard-hitting battle with,first public acts was a bard-hitting battle with,1,48,0.020833333333333332,1
+f04-096-04,193,train from London Bridge of which,train from fondon Bridge of which,1,33,0.030303030303030304,1
+f04-096-05,193,he was in charge . The two could,he was in chorge . The twro could,2,32,0.0625,2
+d05-008-07,199,derived little comfort from it .,derived little comfort from it.,1,32,0.03125,2
+d05-008-00,199,The new century opened with James 1 ascending,The new centurg opened with James 1 ascending,1,45,0.022222222222222223,1
+d05-030-06,199,"the Jesuit , Fisher . But anyone who was friendly","the Jemit , Fisher . But anyone who was triendly",3,49,0.061224489795918366,2
+f04-096-06,193,have joined this train by taking,beve jerined this train by tarking,5,32,0.15625,3
+d05-025-00,199,In that year Shakespeare had just turned,In that year Shakespeare had just tuined,1,40,0.025,1
+f04-093-02,193,"girl , and he said he had last seen her","girl , and te soid he had last seen her",2,39,0.05128205128205128,2
+d04-131-02,198,burdens of Egypt : How was it that Israel was,burdens of Egupt . How was it that Israel was,2,45,0.044444444444444446,2
+d04-081-00,193,"Ben Zoma said : "" The days of 1thy life","Ben yoma sand : "" Thedays of 1 thy life",4,39,0.10256410256410256,6
+f04-100-06,193,"signalman at Purley Oaks , who had","seyalmars at Rurley Oaks , wher had",8,34,0.23529411764705882,3
+f04-100-03,193,and this matched reasonably well with,and thin matehed reasemably well with,4,37,0.10810810810810811,3
+d05-008-05,199,"but those hopes were dashed . True , a new Prayer","but those Lopes were dashed . True , a new Prayer",1,49,0.02040816326530612,1
+d04-071-05,192,"as days of HEAVEN ON EARTH "" That","gs days of HfAHEN oN fARTH ,, T hot",9,33,0.2727272727272727,7
+d04-131-03,198,brought out from under the burdens of Egypt ?,brought out from under the burdens of Egygt 9,2,45,0.044444444444444446,2
+d05-025-03,199,just learning to read . James was followed by,just learning to read . James was folowed by,1,45,0.022222222222222223,1
+d05-030-03,199,"by Calvinists and Puritans , and the sentiment was","by Calvanists and Pnritans , and the sentiment was",2,50,0.04,2
+f04-093-05,193,A passenger at Victoria said he had seen,a9 parenger at Victoria savid he had seen,5,40,0.125,3
+f04-096-00,193,A guard reported that at East Croydon,a guard reported that at East Croydon,1,37,0.02702702702702703,1
+d04-131-01,198,people . ( 1 ) I will bring you out from under the,people . INl I will bring yo out frow under the,7,50,0.14,5
+f04-100-10,193,been used to seeing couples engaged in,been used to seeing couples engaged in,0,38,0.0,0
+d04-131-04,198,"Because , they kept the Passover and they were",Because  they cegt the Passover and they were,3,46,0.06521739130434782,2
+d05-040-05,201,table which was handy for the most improbable uses .,toble whid was haudy for th most improbualte wses .,9,52,0.17307692307692307,6
+f04-093-06,193,"a young lady "" as near as possible ""","a yoenng Lody "" as neor as posible """,6,36,0.16666666666666666,4
+f04-100-04,193,the timetable of the train in question .,the Minetable of the trein in question .,3,40,0.075,2
+f04-100-07,193,"seen , as the train passed his box , a","seen , as the train possed his box , a",1,38,0.02631578947368421,1
+d04-075-00,192,"The Messusah , which is nailed on the doorposts","The Hessusal , which is mailed oa the dooomposts",6,47,0.1276595744680851,4
+f04-093-01,193,was able to identify a photograph of the,wos able to identify a potergraph of the,4,40,0.1,2
+f04-096-08,193,at East Croydon . He also believed,at Eat Croydon .Jle alser believed,5,34,0.14705882352941177,4
+d04-075-01,192,contains those two lessons . The third lesson,confaivs those two lessowe . Te third flescon,7,45,0.15555555555555556,4
+f04-096-03,193,a first-class compartment of the,a first-classs compartment of the,1,32,0.03125,1
+f04-096-10,193,"South Croydon , and he remembered","Serth Croydon , and he remembered",2,33,0.06060606060606061,1
+d05-008-03,199,"spoiled that . The Puritans had high hopes , for","spoiled that . The Puritans had high hopes , for",0,48,0.0,0
+d04-131-05,198,"eating Matzos in Egypt and the "" Feast of Matzos ""","eating Matzos in Eguipt and the "" feast of Hatros""",6,50,0.12,4
+d05-008-01,199,the throne . He was quite prepared to be,the throne . He was quite prepared to be,0,40,0.0,0
+d05-030-07,199,"with James and Charles , the Puritans argued ,","with James and Charles , the Puritans argned ,",1,46,0.021739130434782608,1
+f04-100-02,193,"hour before her body was discovered ,","her before her body was discovered ,",2,37,0.05405405405405406,1
+d04-075-05,192,"the "" tsitsits "" . This lesson used to be read","the ""' Asitsits , , . This 1esson used to be pead",7,46,0.15217391304347827,6
+d05-040-01,201,Laud made a positive approach . He set out to increase,Cand made apositire approad . He set at tr increase,9,54,0.16666666666666666,6
+d04-125-01,198,without which Society cannot make progress . And we drink,without which saciety cannot make progsess . And we drinc,4,57,0.07017543859649122,3
+d05-025-02,199,before . Bacon was at work and Milton was,before . Bacon was at worke and Milton was,1,41,0.024390243902439025,1
+d05-040-03,201,and so was the office of a bishop . Altars should be,and so was th office of a bishop . Altars should be,1,52,0.019230769230769232,1
+d04-125-04,198,redemption : ( 1 ) I will bring you out from under the,redeuffion : I  I will bring yo out frowr under the,10,54,0.18518518518518517,6
+f04-093-08,193,"a man "" very close in conversation and","a maon "" very cleose in comveretion and",5,38,0.13157894736842105,3
+f04-100-00,193,Medical evidence established that Mary,Medicul evidence establited thert Mary,5,38,0.13157894736842105,3
+d04-089-05,194,symbolises the bitterness that is hurled against us .,sywbolises the bitterness that is hurled against us .,1,53,0.018867924528301886,1
+d05-040-02,201,a sense of reverence . The Prayer Book was to be respected,a surse of reverence . Te Prayer Bol was trbe respted,9,58,0.15517241379310345,6
+f04-093-00,193,At Clapham Junction a ticket-collector,at Clapham unetion a ticket-callector,4,38,0.10526315789473684,3
+f04-100-05,193,More important evidence came from a,More importout emietence came from a,5,35,0.14285714285714285,2
+d04-096-06,195,"facts "" together and explains them , represents the Oral","Jacts "" togaher and exlins them , represents the oral",6,56,0.10714285714285714,4
+d05-030-00,199,"Forever associated with Charles is Archbishop Laud ,","Frrever associated with Charles is Archubishop Land ,",3,52,0.057692307692307696,3
+d05-008-04,199,"James had grown up in Presbyterian Scotland ,","James had grown up in Presbyterian Scotleand ,",1,45,0.022222222222222223,1
+f04-100-01,193,Money had been dead for about an,Money had been dead for about an,0,32,0.0,0
+d05-021-05,199,"definite . It was at this time , too , that King James made","definite . It was at this time , too , that King James made",0,59,0.0,0
+d05-008-02,199,tolerant towards Rome though the Gunpowder Plot,tolerant towards Rome though the Gunpower Plot,1,47,0.02127659574468085,1
+d05-030-04,199,mutual . But Laud was no Romanizer . One of his,mutral . But laned was no Romaniger . One of lis,6,47,0.1276595744680851,4
+d05-030-02,199,led us to believe . Laud was enthusiastically hated,led us to beliebe . Land was enthusiastically hated,2,51,0.0392156862745098,2
+d04-111-02,196,Derush ; ( 4 ) Leaning-back represents Saud .,Derush ; cul Leaning-back reeresentr Sand .,8,45,0.17777777777777778,5
+d04-101-02,195,"Living the life of the Torah ( "" dipping-in "" ) makes us","hiving the fife of the Corah (""dieping-in ' ) makes us",7,56,0.125,7
+d04-111-09,196,that is hurled against us . The Salt-water,that is hurled against us . The Salt-water,0,42,0.0,0
+f04-100-09,193,compartment ; but he seemed to have,comportment ; but he seened to hewre,5,35,0.14285714285714285,3
+d05-021-07,199,a Bible translation - the Authorized Version,a Bible tranlation - the Authoriged Nersion,3,44,0.06818181818181818,3
+d04-111-04,196,the literal meaning of Pesach which,the eiteral meauing of pesach which,3,35,0.08571428571428572,3
+d04-125-00,198,"And we answer , that the Lord our God gave us "" four freedoms ""","And we answer , that the Lord oor Eod gave us "" for freedous """,4,63,0.06349206349206349,4
+d04-086-00,194,And the tsitsits had a message sealed inside the knots,And the tsitsits had a messoge sealed inside the Knots,2,54,0.037037037037037035,2
+f04-096-01,193,he had seen what was accepted as the,he had seen what was avepted as the,2,36,0.05555555555555555,1
+e06-006-03,202,"for spawning . Both result in crowding ,","For spawning . Both result in crowding ,",1,40,0.025,1
+d04-125-02,198,""" four cups "" to thank the Lord our God for the "" four","n foor upsi to thans the Lord our God for the "" four",6,54,0.1111111111111111,5
+d04-089-07,194,and that God dwells within us .,"and that G0d dwells wifrir , us .",6,31,0.1935483870967742,3
+d04-101-01,195,"more of the Torah and the Oral Tradition , our inheritance .","more of the Corah aud the Olal ( radiion , ous inheritance .",7,60,0.11666666666666667,6
+d05-008-06,199,Book was issued in 1604 but the Puritans,Burrk was issued in 1650y but the puritans,6,40,0.15,3
+d04-089-01,194,"so are we deficient without spiritual knowledge , and to","so are we deficient without spiritual Lnouledge , and to",2,56,0.03571428571428571,1
+d05-030-01,199,now so much nobler a figure than former historians,now so much nobler a figure than former historians,0,50,0.0,0
+d06-000-05,202,"is worrying them , to find the original","is worrying them , to finct the original",2,39,0.05128205128205128,1
+d05-021-01,199,"been the mood which produced the Black Rubric , for","been the mood wtaich produced the Beack Rubric , for",3,51,0.058823529411764705,2
+e06-006-02,202,with that of the suitability of ground,with that of the suitability of ground,0,38,0.0,0
+d04-111-06,196,Bitter-Herbs represent the spiritual,Bifeer- Her6s reereseut the spirifual,7,36,0.19444444444444445,4
+d05-025-06,199,a deliberate return to the Book of 1549 and,a deliberate rehurn to the Gook of 1549 and,2,43,0.046511627906976744,2
+e06-006-06,202,this is seen on the 150 miles of spawning,this is seen on the 150 miles of spawning,0,41,0.0,0
+d05-025-07,199,became the foster mother of some of the most,became the forter mother of some of the most,1,44,0.022727272727272728,1
+d04-111-07,196,"principle and this gives us "" a wink "" ( Remez )","erincigele . and this gives us "" a miut "" CRener )",12,48,0.25,5
+d06-000-03,202,to pull themselves together . Far better,to pull themselves together . Far beter,1,40,0.025,1
+e06-006-01,202,the light pressure is inevitably mixed,the light pressure is ineritably mixed,1,38,0.02631578947368421,1
+d06-091-00,202,There may be some who will argue that,There may be some who will argue that,0,37,0.0,0
+f04-093-04,193,a train for the short run to Victoria .,a tran for the short mn to Wictori .,5,39,0.1282051282051282,3
+d05-021-02,199,"it says that ' the Body and Blood of Christ , which are","it says that "" the Budy and . Rlood of Christ , which are",5,55,0.09090909090909091,4
+d06-000-01,202,"of use telling even children , as I have","of use telling even children , as I have",0,40,0.0,0
+d06-000-00,202,In the first place it is not a great deal,In the first place it is not a great deal,0,41,0.0,0
+d04-125-03,198,"freedoms "" which are Divine . There are four ways of",freedous' which are Nivine . There are four ways of,4,52,0.07692307692307693,3
+d04-081-07,193,Deliverance : Passover and its connection,Deliveronce : Passover and its conneetion,2,41,0.04878048780487805,2
+d04-089-02,194,cure our mental incapacity we should be willing,cure our mental incapacity we should be willing,0,47,0.0,0
+d04-131-06,198,was known even to Abraham and Lot .,bas xowy even to Morahaw and lot.,9,35,0.2571428571428571,5
+d06-091-02,202,"they say , to get into a rut . Save us","they say , to get into a rut. Save us",1,38,0.02631578947368421,2
+d04-101-00,195,"We dip into both , at the Seder . And we want to understand","Ne dig into bath , at the Seder . And we wout to undertand",6,59,0.1016949152542373,5
+e06-006-05,202,them - thank Heaven ! A good picture of,them - thank Heaven ! A good picture of,0,39,0.0,0
+d04-086-01,194,just as there is a message sealed in the four emblems which,Just as there is a message sealed in the four embtems which,2,59,0.03389830508474576,2
+d04-096-04,195,ourselves and have peace with one-another . And the sweet,oursellves and have pearce with one-anthes . And the sweet,4,57,0.07017543859649122,3
+d04-101-03,195,"meek : "" But the meek shall inherit the earth ; and shall","meex: "" But the meex staall inher it the earthijand Shall",10,57,0.17543859649122806,10
+e06-006-00,202,The effect of bottom congestion due to,The Effect of bottom congestion due to,1,38,0.02631578947368421,1
+d06-091-08,202,a critic may say - you are calling,a critic may say - y0u are calling,1,34,0.029411764705882353,1
+d04-096-05,195,"Mortar ( the CHARAUSES in Hebrew ) that binds all the "" hard-","Nottas Che CHARAuSEs in Hebrew) that binds alg the ""i hard-",11,61,0.18032786885245902,8
+d06-000-02,202,"already suggested , not to be silly or","alleady suggested , not to be silly or",1,38,0.02631578947368421,1
+d04-096-03,195,"Levit. 2 , 13 . ) Salt preserves and we should have this salt in","hevit . 9 , 19. ) Salt oreserves and we should have this salt in",6,64,0.09375,6
+d06-091-07,202,"week , they are going to have . If - such","weck , they are going to have . If- such",2,41,0.04878048780487805,3
+d06-091-04,202,worse the school system whereby for,worse the scho0l system whereby for,1,35,0.02857142857142857,1
+d06-091-06,202,"exactly what , on any given day of the","exactly what , on any given doy of the",1,38,0.02631578947368421,1
+e06-006-07,202,grounds from the Viking in the north down,grounds from the Viking in the north down,0,41,0.0,0
+d04-117-05,197,"discussions , saying : "" Anybody who is hungry , let him come","discussions , saying : """" Anypbody oho is hungry , lethim come",4,61,0.06557377049180328,5
+d06-000-07,202,up either for the sham it is - and many,up Either for the shatn it is- and many,4,39,0.10256410256410256,4
+d06-000-08,202,fears are based upon completely,fears are based upon Completely,1,31,0.03225806451612903,1
+d04-111-05,196,is called : The Feast of Matzos . The,is called . The feast of Mat20s . The,4,37,0.10810810810810811,3
+d05-021-00,199,This indicated how ephemeral in the Church had,This indicated how ephemeral in the Chuerch had,1,46,0.021739130434782608,1
+d04-117-04,197,and we invite anybody who wishes to partake in our,and we invite anybody who wishes t0 partake in our,1,50,0.02,1
+d06-091-05,202,meals everybody knows beforehand,meals every6oody Knowrs beforehand,4,32,0.125,2
+d06-000-04,202,to help them to face whatever it is that,to help them to face whatever it is that,0,40,0.0,0
+d04-121-05,197,questions is seeking the opinion of the one who is,questions is secking the opinion of the one who is,1,50,0.02,1
+e06-006-04,202,so there is no need to try to separate,50 there is no need to try to separate,2,38,0.05263157894736842,1
+d04-089-03,194,to learn . Education is always the most important task .,"to learn . ECducafion is always the most , mportaut task .",5,56,0.08928571428571429,3
+d06-091-09,202,"us to adventure , do not strangle us before","us to acdventure , d0 not strangle us before",2,43,0.046511627906976744,2
+d06-000-09,202,irrational pre-conceived notions - or to,irr ational pre- conceired notions - or to,3,40,0.075,4
+d06-091-03,202,from the school curriculum and even,from the sCho0l curriculum and Even,3,35,0.08571428571428572,2
+d06-091-01,202,"routine destroys the soul . It is so easy ,","routine destroys the soUul . I iss0 easy ,",4,43,0.09302325581395349,4
+d04-111-11,196,the richness of the Law and that we should,fhe richnesp of fhe taw and that we shevld,6,42,0.14285714285714285,5
+d04-121-02,197,really interrogations to examine into the principles of the four re-,really interrogations tocxam ine ino the principles of the four re.,5,68,0.07352941176470588,4
+d04-117-03,197,"were eating in Mitzrajim , to show they were willing to learn ;","were eating in Mirzrajis , t0show they were willing to leon ;",6,63,0.09523809523809523,4
+d04-086-04,194,Charauses ( a kind of fruit mixture in likeness of the,Charauses (a kind of fruif mixture in likeness of the,2,54,0.037037037037037035,3
+d04-086-02,194,"are used on Passover , to depict the "" time of our freedom "" .","are used on Passover , to depict the "" "" time of our Freedom """" .",4,62,0.06451612903225806,3
+d04-117-06,197,"and eat , Anybody who is thirsty , let him come and","and eut , Anybody who is thirsty , 1et him come and",2,51,0.0392156862745098,2
+d06-000-06,202,cause and then deal with it ; show it,cause and then deeal with it ; show it,1,37,0.02702702702702703,1
+d04-117-00,197,Leaning back carries the concealed message . And we,Le aning back carries the concealed message.And we,3,51,0.058823529411764705,5
+d04-111-10,196,and the sweet Mortar in which we dip-in represents,and Ene swreet cor far in which we dige-in repre sents,9,50,0.18,7
+d04-121-00,197,And we want all to eat and drink His Great Philosophy of the,And we wau all toecet and drink His Grear phlosophy of the,8,60,0.13333333333333333,5
+e06-026-09,205,and Suffolk beaches .,and Suffolk beackes .,1,21,0.047619047619047616,1
+e06-010-07,203,spawning herring are always found .,pausing horing are alagys fand .,9,35,0.2571428571428571,4
+d06-011-05,204,impression that nothing nasty ever,impresions that nothing rasty ever,3,34,0.08823529411764706,2
+e06-003-00,204,Thus we can see that herring,Thas wve can bee that tersing,5,28,0.17857142857142858,4
+d06-107-08,204,sympathy with the young wife,sympatty with the yourg wite,3,28,0.10714285714285714,3
+e06-015-02,204,though somewhat dim picture .,hough somewhat dim pictue .,2,29,0.06896551724137931,2
+e06-026-05,205,longshore fishings . The surface,longstore fishings . The surface,1,32,0.03125,1
+d06-011-09,204,which occur less frequently than,which occur len freguenty than,4,32,0.125,2
+e06-003-01,204,"movements , although primarily","Wovements , altough ptuimarity",5,30,0.16666666666666666,3
+d06-104-04,205,Monday was day six and Tuesday,Marday was day sit and Tnesday,4,30,0.13333333333333333,3
+e06-026-08,205,with it the herring to the Norfolk,with it the herring to the Nofolk,1,34,0.029411764705882353,1
+e06-026-03,205,different winds . Strong westerlies,different wirds . Strong westerlies,1,35,0.02857142857142857,1
+d06-067-06,205,thirty even sixty miles from his,thirty even sitty miles from his,1,32,0.03125,1
+e06-015-07,204,going to travel a hundred,going to travet a hundred,1,25,0.04,1
+d06-107-07,204,into a dull routine . I have great,into adullt toutine . I habe great,4,34,0.11764705882352941,4
+d06-104-08,205,knowing exactly what the subject,Enowing exactly what the subyelet,4,32,0.125,2
+d06-104-03,205,"to five of the timetable , the following",Lofive of the timetable the following,4,40,0.1,3
+e06-003-06,204,great fisheries that depend on them :,great fisheries that depend on them :,0,37,0.0,0
+e06-026-04,205,are well known to bring good,are well known to bring good,0,28,0.0,0
+e06-003-05,204,"geography . Geography , too , names the","geagrapty . Geograrhy , too , mares the",5,39,0.1282051282051282,3
+d06-104-05,205,started day one again and so on .,started day one again and so on .,0,33,0.0,0
+d06-104-02,205,Monday to Friday were days one,Monday to Friday were days one,0,30,0.0,0
+d06-104-09,205,would be on Friday afternoon at,would be on Friday afternoon at,0,31,0.0,0
+e06-030-04,204,"course - one breeze will not do it ,","course-one breeye wit not do it ,",5,36,0.1388888888888889,5
+e06-015-05,204,shoals that gather at the Knoll or,thoals that gather at the lnoll or,2,34,0.058823529411764705,2
+e06-026-01,205,explains how these migrating herring,explains how these migrating herring,0,36,0.0,0
+d06-104-07,205,week being the same with a pupil,welk being the same with a pupil,1,32,0.03125,1
+e06-003-10,204,the herring spawn along the northern,hee tetsing ppewn alang tte horthern,10,36,0.2777777777777778,6
+d06-104-01,205,day week so that in the first week,day week so that in the first week,0,34,0.0,0
+e06-030-08,204,there is an easterly drift special,theni isan lastenly luift special,7,34,0.20588235294117646,5
+d06-067-07,205,work . The only connexion is the,work . The only conerion is the,2,32,0.0625,1
+d06-011-02,204,it is a good idea to condition a child,it is a goot idea to condition a chitd,2,38,0.05263157894736842,2
+d06-107-09,204,who does not always want to do,who does not alway want to do,1,30,0.03333333333333333,1
+d06-104-00,205,"They only worked , of course , a five-","They only worked , of course , a five-",0,38,0.0,0
+e06-030-00,204,"Easterly winds , on the other hand ,","Earterly tds , on the other hand ,",4,36,0.1111111111111111,2
+d06-104-06,205,By this means they avoided each,By this mears they avoided each,1,31,0.03225806451612903,1
+e06-015-01,204,and fishing gear leads to an overall,and feiting gear leads to an overall,3,36,0.08333333333333333,1
+e06-049-06,205,"it , swimming at the same speed","t , swimming at the same speed",1,31,0.03225806451612903,1
+d06-025-06,205,"secret plan , Of the things He will","secret plar , of the things the will",4,35,0.11428571428571428,3
+d06-025-07,205,do for the world Using my hand .,do for the world Using my hard .,1,32,0.03125,1
+e06-030-07,204,but quite apart from this wind effect,but gwite apart fromn this wind eftlect,5,37,0.13513513513513514,3
+e06-049-04,205,aware of the moving footrope before,aware of the moving footr ope before,1,35,0.02857142857142857,2
+d06-011-07,204,is unwise . As I shall suggest in a,is unwise . as I thalt suygest in a,4,35,0.11428571428571428,3
+e06-026-06,205,water that is blown offshore must,water that is blown offs hore must,1,33,0.030303030303030304,2
+e06-026-07,205,be replaced by an underflow bringing,be replaced by an underflow bringing,0,36,0.0,0
+d06-107-06,204,To have order does not mean getting,To have order does nat tean getting,2,35,0.05714285714285714,2
+e06-026-02,205,are biased to east or west by the,are biased to east or west by the,0,33,0.0,0
+d06-003-01,203,"by laughing at what are very real fears . As adults , we know","yy lenghing at what are my real feas . Ao adalts , we bow",11,61,0.18032786885245902,7
+e06-015-08,204,miles farther south before they,Imites Jarther south before they,3,31,0.0967741935483871,2
+d06-107-02,204,notice in the entrance saying which,Notice in the entranc saying which,2,35,0.05714285714285714,2
+d06-056-03,206,the best way is probably to seek advice .,He leut way is probably to seet advice .,5,41,0.12195121951219512,3
+d06-067-08,205,pipeline of the railway on which they,pipeline of the railway on which they,0,37,0.0,0
+e06-010-06,203,gravelly soil of these many roughs where the spring-,govelly wil of there nany roaghs where the pping-,9,52,0.17307692307692307,6
+d06-025-04,205,"Because of the plan That God , Who","Because of the plar That god , who",3,34,0.08823529411764706,3
+d06-056-05,206,"if the cause of our pain is too deep seated ,","if the caue of ouur pain is too deap seded ,",5,45,0.1111111111111111,4
+e06-030-09,204,"to this rump of coastline , caused by","to this temp of coastting , caused ly",5,37,0.13513513513513514,3
+d06-107-03,204,day of the timetable it was - but,tay of the timctable it was-but,4,33,0.12121212121212122,5
+e06-003-04,204,are also closely related to the sea-bed,are also closely Letated to the searbed,3,39,0.07692307692307693,2
+e06-030-02,204,recent years have shown . A succession,ANceNt years tave thown . A succenion,7,38,0.18421052631578946,4
+e06-049-03,205,The evidence suggest that the fish are,The evidence suggest that the fish are,0,38,0.0,0
+d06-067-05,205,"piece . Now a man may live twenty ,","piece . Now a man may live twenty ,",0,35,0.0,0
+d06-076-03,203,We have a saying ' My head will never save my feet ' . Time,we have a aying ' ty head will sever sove ny fat ! Tine,12,59,0.2033898305084746,10
+e06-049-00,205,Let us consider first what would,tet ws consider first what would,2,32,0.0625,2
+d06-011-03,204,to some extent against it . To keep a child,to some extent against it . To heep a chitad,3,43,0.06976744186046512,2
+d06-011-08,204,later chapter there are some situations,later chapter there are some situatians,1,39,0.02564102564102564,1
+d06-107-05,204,and kept everybody on their toes .,and hept evenybody on their thaes .,4,34,0.11764705882352941,3
+d06-025-05,205,"dwells in my hand , Knows this","dwells in my hand , Unows this",1,30,0.03333333333333333,1
+d06-076-04,203,after time we forget something and have to go back,ofter time we forgat sonething and have to go bact,4,50,0.08,4
+e06-049-02,205,that of flat fish on the bottom .,that of flat fish on the Lodom .,3,33,0.09090909090909091,1
+d06-003-04,203,that children should be molly-coddled - they must be made,that diltron stould be moly-ooddled - they mart be made,9,57,0.15789473684210525,4
+d06-076-01,203,"as fully as possible , without having our energy sapped by un-","ar fally ar posible , withont haring our orangy oupped by an-",13,62,0.20967741935483872,9
+e06-046-04,203,"wave of disturbance , it is obvious that without something","ware of distarbance , it is odviow that withont something",6,58,0.10344827586206896,4
+e06-046-02,203,"sand ; or even in the case of flat fish , by vibrations","sond ; or even in the are of fat firt , by ribrations",7,55,0.12727272727272726,5
+e06-010-02,203,"they migrate easterly to the Norwegian side , or westerly , until","thy ngrate cartoly to the Horveyion oide , or werterly , uatil",14,65,0.2153846153846154,7
+d06-011-06,204,"happens is not merely dishonest , it","happpeens is not merety dishonest , it",3,36,0.08333333333333333,2
+e06-049-01,205,appear to be the simplest case -,appear to he the simplest case-,2,32,0.0625,3
+e06-010-04,203,echo-sounders . Bottom crowding comes when they cannot reach,ecto-sounders . Batton crowding coner when thy conot reach,8,60,0.13333333333333333,5
+e06-010-03,203,in the shallower water the mile wide layers disappear from the,in the stallower water the mile wide lagers disgpor fom the,7,62,0.11290322580645161,4
+d06-096-04,206,commerce may be kept going - though if ever,commerce may be bept gsing-thsugh it ever,6,43,0.13953488372093023,5
+d06-111-02,203,sit down quietly and make a list of everything she has got to,sit down griaty ond mabe a list of overgthing ohe har got bo,11,61,0.18032786885245902,7
+e06-046-03,203,through or along the bottom . ) But given such a bow,through or along the bottom.f Bat giren such a bow,5,52,0.09615384615384616,5
+d06-056-08,206,involving careful and patient treatment .,involving careferl and patient frealment .,4,41,0.0975609756097561,2
+d06-096-06,206,of ' staggered ' hours it may do an immense,"of "" staggered "" fours it may do an imemse",5,43,0.11627906976744186,4
+e06-010-00,203,In this 200-fathom trench the herring do not touch the bottom .,I this 200-fathon trench the heving do not tonh the botton .,7,63,0.1111111111111111,5
+d06-011-00,204,Because situations which may contain,Because situations which Imay contain,1,36,0.027777777777777776,1
+e06-021-05,206,only one among thousands who do not .,only ane among thousands wl do not .,3,37,0.08108108108108109,2
+e06-000-00,206,This could hardly happen without the,This could bardly lappen witlhrout the,4,36,0.1111111111111111,3
+d06-003-03,203,but to a child they are very real . Not that I am suggesting,bat to a dild they wre rery reat . Nat that I an saygerting,11,60,0.18333333333333332,8
+d06-111-00,203,"I would not want to either , but if she wants to get through","I would nat want to eithe, , but if ohe wonts to get thogh",6,60,0.1,5
+e06-015-09,204,spawn . Some will spawn at the,spawn Name wil spawn aut hhe,7,30,0.23333333333333334,5
+d06-027-04,206,"we face life boldly , many of the shadows are","we face lite boldy , many of the stradows are",4,45,0.08888888888888889,3
+e06-021-06,206,But this southerly migration is not,Bert this southerly migration is not,2,35,0.05714285714285714,1
+d06-111-03,203,"do , note the order in which they can most conveniently be","do , note the order in whicd they can nost conveniently be",2,58,0.034482758620689655,2
+e06-030-03,204,of winds is needed for this effect of,of winds is weeded far this efect of,3,37,0.08108108108108109,3
+e06-010-01,203,Their descent stops at the end of the light pressure . But,Their dercont otops at the ond of the light prenare . Bat,8,58,0.13793103448275862,5
+d06-003-02,203,"that their fears are groundless , indeed to us they appear laughable ,","that their feoars are groundles , indeed to as they appear laghable ,",4,70,0.05714285714285714,4
+e06-000-01,206,herring having some orientation with the,bering leaving some arientation wilt the,7,40,0.175,4
+d06-003-05,203,"to face their fears , to see through them and come out on the","to face their fears , to vee through then and core ont on the",4,61,0.06557377049180328,4
+d06-076-00,203,Can we then frame some ' rules ' which may enable us to live life,Can we then frave some ' rules ' wich nay enable w to live life,5,65,0.07692307692307693,4
+d06-107-00,204,"It was a little complicated to work ,","It was a little complicated to wart ,",2,37,0.05405405405405406,1
+d06-011-01,204,"all the elements of fear can arise suddenly ,","all the elements of fear can aris wellenty ,",6,45,0.13333333333333333,2
+d06-111-05,203,"- you must , for example , do your shopping on the morning of","- you nurt , for example , do your ohopping on the morning of",3,61,0.04918032786885246,2
+d06-067-01,205,individual has become so complex,individual has hecome so compter,3,32,0.09375,2
+e06-000-03,206,"is caused during the daytime , and that","is caused derring the daytime , and that",2,39,0.05128205128205128,1
+e06-021-01,206,fish at a certain spawning ground may,tol at a certain spawning ground may,4,37,0.10810810810810811,1
+d06-096-05,206,it becomes possible to work out a system,it becomes possible to wort out a system,1,40,0.025,1
+e06-010-05,203,their optimum depth ; and this coincides with the suitable,their optinam depth ; and this coincides with the suitable,2,58,0.034482758620689655,1
+e06-015-06,204,other banks are most of them,ather bantss are most of them,3,28,0.10714285714285714,2
+d06-011-04,204,of twelve or thirteen under the,of fwelve ant thirten under the,5,31,0.16129032258064516,3
+e06-000-04,206,the herring must continue to migrate over,the berring must cantinue to migrale over,3,41,0.07317073170731707,3
+e06-000-05,206,the ground as well as in midwater and,tae ground as wele as in midwater and,2,37,0.05405405405405406,2
+d06-003-00,203,Even worse is to laugh . Tremendous damage may be done to a child,Eren worse is to layh . Premendous danage nog be done to a child,8,65,0.12307692307692308,5
+e06-021-00,206,So the arrival of any particular shoal,So the exsival of any perticurlar sloal,6,38,0.15789473684210525,3
+e06-049-07,205,"for an unknown period of time , until","for an unknown perod oftime , untit",3,37,0.08108108108108109,4
+e06-021-03,206,"that find it if enough are travelling , just as","that find it if enouigh are travelling , jut as",2,47,0.0425531914893617,2
+e06-021-04,206,the robin who gets back exactly may be,the rolein whes gets bad exactly may bee,7,38,0.18421052631578946,4
+d06-096-00,206,I am more than conscious of this . How anybody,I am more than couscives of this . How angbody,4,46,0.08695652173913043,2
+d06-096-02,206,out for forty years I find difficult to understand .,set for forty years I find difticult to understand .,3,52,0.057692307692307696,2
+d06-027-06,206,"come what may , we are never alone when","come what may , we are never alone wlen",1,39,0.02564102564102564,1
+d06-096-07,206,amount of good over and above relieving,amount of good over and above refieving,1,39,0.02564102564102564,1
+d06-027-00,206,"Toyohiko Kagawa . Loving Saviour , who experienced","Toyolito lagawa . loving laviour , wess experienced",8,50,0.16,5
+d06-096-01,206,can go through the same routine day in and day,can go through the same routine day in and day,0,46,0.0,0
+d06-025-02,205,Was this : That a secret plan Is hid in,was this : That a secrelplan Is hid in,3,39,0.07692307692307693,3
+d06-027-03,206,"be really afraid , help us to know that when","be really afraid , beetp ts to know fhat wten",6,44,0.13636363636363635,4
+e06-000-06,206,during the swim ( the swim at East Anglia,derring the sevim I the swines at East Anghia,9,41,0.21951219512195122,5
+e06-015-03,204,The details are harder still to see .,The betaits are tarder speit to bel .,9,37,0.24324324324324326,4
+d06-111-04,203,done ( or must be done because of other predetermined factors,done (or maot be done becuse of other predetermined factors,4,61,0.06557377049180328,4
+e06-021-02,206,be accidental . Yet there will always be some,be accidental . Yet there will alwvays be some,1,45,0.022222222222222223,1
+d06-096-03,206,A lot of it is inevitable so that industry and,a lot of it is incvitable so that indurstry and,3,46,0.06521739130434782,3
+e06-000-02,206,sea bottom . It means that the crowding,sea beoffon . It means that the crouding,5,39,0.1282051282051282,2
+e06-006-09,202,the western edge of the Norwegian,the western edge of the Norwegian,0,33,0.0,0
+e06-037-03,202,"at slack waters , even in daylight","at slack waters , even in daylight",0,34,0.0,0
+d06-056-02,206,Any mental confusion can cause this and,Any mental contursion cen caunse fhis end,6,39,0.15384615384615385,5
+e06-041-04,202,the water or along the ground .,the water or along the ground .,0,31,0.0,0
+d06-067-02,205,that it taxes the mind . Two hundred,that it faxes the mind . Iwo Ludred,4,36,0.1111111111111111,3
+e06-041-05,202,Underwater films suggest that the,Underwater films suggest that the,0,33,0.0,0
+e06-041-01,202,"that all fishing gear , when moving ,","that all fishing gear , when moving ,",0,37,0.0,0
+d06-056-04,206,As we are unable to cure our own bodies,As we ere unab le fo cure oeer own beodkies,7,39,0.1794871794871795,6
+d06-056-01,206,a burden to their families and their friends .,a leuvrolen to their families and theris frrends .,8,46,0.17391304347826086,3
+e06-006-08,202,to the Klondykes and the Reef along,to the Kondykes and the ReEf along,2,35,0.05714285714285714,2
+e06-037-04,202,"sometimes ; and the high swimming ,","sometimes ; and the high swimming ,",0,35,0.0,0
+e06-037-05,202,when fish are caught only in the top,when fish are caught only in the top,0,36,0.0,0
+d06-027-02,206,"nature knows better than we do , what it is to","nature knous leetler than we do , what it is to",4,46,0.08695652173913043,2
+e06-037-00,202,The East Anglian behaviour ( see p. 82 ),The East Anglian benaviour I see p. 82I,4,40,0.1,4
+e06-041-07,202,have also shown plaice moving before,have als0 shown plaice moring before,2,36,0.05555555555555555,2
+e06-041-03,202,probably through waves or vibrations in,probably through waves or vibrations in,0,39,0.0,0
+e06-041-09,202,being gathered inwards by the ropes .,being gathered inwards by the ropes .,0,37,0.0,0
+e06-041-00,202,The Bow-wave Theory . This assumes,The Bow-wave Theory . This assumes,0,34,0.0,0
+e06-037-06,202,few yards of netting . These and other,few yards of netting . These and other,0,38,0.0,0
+e06-041-08,202,a seine net in just the same way after,a seine net in just the same way after,0,38,0.0,0
+d06-027-01,206,"all human emotion , and whose sensitive","all , hecman emotioun , and Wleose remsitive",10,39,0.2564102564102564,5
+e06-041-06,202,footrope of a trawl does this . Films,fo0tYope of a trawt does this . Films,3,37,0.08108108108108109,2
+e06-041-02,202,"sends before it a kind of scaring effect ,","sends before it a Kind of scaring Effect ,",2,42,0.047619047619047616,2
+e06-037-10,202,them is beyond the present scope .,them is beyond the present scope .,0,34,0.0,0
+d06-056-06,206,"so we are unable to cure our own minds ,",so We are enable to ceere geer owe mids,11,40,0.275,7
+e06-037-09,202,to be dying out ; but a full discussion of,to be dying out ; but a full discussion of,0,42,0.0,0
+e06-037-01,202,has always differed from that of the,has always differed from that of the,0,36,0.0,0
+e06-037-07,202,fascinating behaviour mysteries are peculiar,fascinating behaviour mysteries are peculiar,0,44,0.0,0
+e06-037-02,202,"summer fisheries . There is the "" swim ""","summer fisheries . There is the "" swim """,0,40,0.0,0
+e06-037-08,202,"to this fishery , which unfortunately seems","to this fishery , which unfortunately seems",0,43,0.0,0
+e01-014-06,210,to have her gown laced . ',to have her gown laced . ',0,26,0.0,0
+e06-053-08,208,indeed passing over some fish .,indud poring ovr romt frist .,10,31,0.3225806451612903,5
+d06-041-07,208,have declared impossible .,"hare dectarld ,mposite .",7,26,0.2692307692307692,3
+d07-089-04,209,Levi's thesis ! ) The proof text of greeting by,cri'sthesis ! ) The proottext of greetingby,7,47,0.14893617021276595,6
+d07-089-08,209,actual practice of greeting by the divine,actual practice of greeting ly the divine,1,41,0.024390243902439025,1
+d07-093-08,209,four texts quoted in the Mishnah .,four texts quoted in the Hishual .,3,34,0.08823529411764706,1
+e06-070-03,207,"fish like haddock , which would hardly","fisn like nadacck, wnion wovlanoraly",14,38,0.3684210526315789,6
+e06-033-08,207,been the biggest factor through the ages,been the biggest factor tough the ages,2,40,0.05,1
+d06-100-02,207,hardly like to add further to the dullness,harsaly like to oddfutho tothe dulness,9,42,0.21428571428571427,6
+d07-093-01,209,need for the text of the angel are quoted,veed for the text of the angel are geoted,3,41,0.07317073170731707,2
+d06-037-02,207,which causes them to wake feeling worse,which cavses them towakefeelingworse,4,39,0.10256410256410256,5
+e06-033-00,207,"Herring fishermen call this "" the outset "" . It","Herring fishermen call this the outvet "" Ht",6,47,0.1276595744680851,4
+e06-053-07,208,was actually just off the bottom and was,woroclooly just of the Vottom andwas,11,40,0.275,6
+d06-060-06,208,no major complication but results from an,"somojor complcation but ,eoulto from ar",8,41,0.1951219512195122,5
+d07-085-02,209,sugya has been fashioned from material,sugya has been fashioned from material,0,38,0.0,0
+d06-072-09,207,and to do so inevitably builds up tensions which,andto do inevitably builds up tensionsunich,7,48,0.14583333333333334,5
+d06-086-10,208,we would find life considerably less exhausting,wr would jind Sift conriduobity l sxtourlint,19,47,0.40425531914893614,6
+d07-082-04,209,not quoted here because they are not,not quoted here becouse they are not,1,36,0.027777777777777776,1
+d07-093-00,209,The question and answer with regard to the,The question aud answer with regard to the,1,42,0.023809523809523808,1
+d07-089-03,209,by the Gemara in support of R. Joshua b.,by the Gemara in support of R. Joshma 6 .,3,40,0.075,3
+d07-096-06,209,expression appears to have been framed in,expression appears to have been framed in,0,41,0.0,0
+d07-085-01,209,we have a good illustration of how a,we have a good illustration of how a,0,36,0.0,0
+e06-053-05,208,that the wave might be transmitted by the,that the wort mipht te fronsmisted by tte,9,41,0.21951219512195122,5
+d06-060-04,208,"physical illness . There is , nevertheless , a","ptysical i ns . Ther is nevertteiers , a",11,46,0.2391304347826087,6
+d07-082-07,209,the comment of Rami bar Rabh is quoted,the comment of Rami bar Rabh is quoted,0,38,0.0,0
+d07-093-06,209,answer or that our sugya is quoting from,answer or that oer sugya is quoting fromr,2,40,0.05,2
+e06-033-03,207,"ward , the length of half a fleet of nets -","ward,thelengih of nalfafleetof nds-",11,43,0.2558139534883721,10
+e06-053-04,208,"field of disturbance , or bow wave . This suggests","frild op dislurhard , or bow wor . This suppert",15,50,0.3,5
+d07-085-07,209,with the comment given by Samuel .,with the comment given by samuel .,1,34,0.029411764705882353,1
+d07-085-05,209,R. Joshua b. Levi . The proof text for the,R. Joshna b. Levi The proof text for the,3,42,0.07142857142857142,2
+d06-072-05,207,a ' double ' life without ever deliberately,"a ""double life without everdelberately",6,43,0.13953488372093023,5
+d07-102-06,209,on the saying of R. Joshua b. Levi which,on the saying of R. Joshua 6. Vevri which,3,40,0.075,2
+d07-089-10,209,texts to support the thesis of R. Joshua b. Levi .,texts to support the thesis of R. Joshuabitebi:,7,50,0.14,4
+e06-053-01,208,the seine-net film this usually seemed to,Sh mine -Nit pim Shis uwualty rumed to,15,41,0.36585365853658536,7
+d07-089-09,209,Name and the Gemara here quotes the,Name and the gemara here quotes the,1,35,0.02857142857142857,1
+d07-082-00,209,"( Actually , the Mishnah quotes two further proof","itctually , the Mishaah quotes two further proot",5,49,0.10204081632653061,4
+d06-060-02,208,"of the mind is no longer feared or shunned ,","of themind is no lamps jtared or strunneo,",12,44,0.2727272727272727,6
+d06-060-08,208,the diverse pattern which is the twentieth,the dimst pastun which is the Leuntiettt,12,42,0.2857142857142857,3
+d07-082-01,209,"texts and the Gemara explains why these ,","texts and the Gemara explains why these ,",0,41,0.0,0
+d06-086-04,208,the end of the day with far less strain if,Sths indoy thedoy with for h stroinit,15,42,0.35714285714285715,9
+d06-086-08,208,write out all the necessary jobs waiting to,writt out all 'the necerory jols waitinp to,7,43,0.16279069767441862,5
+d06-113-03,208,put all our energies into the particular,"purt olt our ,n1,pics into lt, porticusor",14,40,0.35,5
+e06-053-02,208,happen just after the fish had risen above,"hoppin jiuot oflr Shis firt hod ,io abort",19,42,0.4523809523809524,8
+d06-060-00,208,One of the greatest steps forward that has been,Onrof the preolot stpos forward Ihot har tur,16,47,0.3404255319148936,7
+d07-082-05,209,necessary to prove the point made by,necessary to prove the point made by,0,36,0.0,0
+d07-085-04,209,The sugya is built around the saying of,The sugya is buitt around the saying of,1,39,0.02564102564102564,1
+e01-014-05,210,and I fell out about my not being willing,and I fiell out about my not being willing,1,41,0.024390243902439025,1
+d07-082-03,209,of that passage makes it clear that these are,of that passage makes it clear that these are,0,45,0.0,0
+e06-053-06,208,"sea-bed , though the footrope in this case","Ha-bed , Sthoopt the joodropt in this core",11,42,0.2619047619047619,4
+d06-037-01,207,only a disturbed tossing and turning,only a disturbed tossing and turning,0,36,0.0,0
+d07-085-03,209,already in the hands of the Redactors .,already in the hands of the ledactors .,1,39,0.02564102564102564,1
+d07-093-02,209,here in the same words in which they are,here in the saumre words in which they are,2,40,0.05,1
+d06-072-07,207,of what is going on . It is easier to live life in,of unat is going on Niseagiotolive lifein,14,50,0.28,9
+d06-060-05,208,great deal of tiredness which comes from,Preot deal of linldlu whiot comes fromn,12,40,0.3,4
+d07-100-00,209,The proof text of bringing the tithe to the Temple,The proof fert of bringing the tithe to the Temple,2,50,0.04,1
+e01-018-08,210,upon everything a delicate sentiment .,upon everything a delicate sentiment .,0,38,0.0,0
+d06-100-04,207,for this . I know how much of a drag it can be,for this. I Now nowmucnof adragitcanbe,11,46,0.2391304347826087,11
+d07-089-02,209,Samuel in support of his thesis and quoted,Samuel in support of his thesis and quoted,0,42,0.0,0
+e06-053-03,208,"the footrope , and presumably out of its","Se footrops , and prerumaly outor this",10,40,0.25,6
+d07-085-00,209,"From the above it follows that here , once again ,","From the above it follows that here , ouce again,",2,50,0.04,3
+d07-100-05,209,a familiar interpretation which had,a familiar interpretation which had,0,35,0.0,0
+d06-072-03,207,are possibly like in the surroundings of their,are possibly lite in the surroundings of their,1,46,0.021739130434782608,1
+d07-102-04,209,and the court of Solomon . ' The place of this,and the court of Golomon . ' The place of this,1,46,0.021739130434782608,1
+d06-037-03,207,than when they went to bed . We may begin,"than nen theywenttobed , We maybegin",7,41,0.17073170731707318,8
+d06-086-06,208,aimlessly along is more wearying than any-,ainlty alorpp is mort weorying fhanony-,13,42,0.30952380952380953,6
+d06-086-00,208,The housewife would find life far less tiring,"T houscasit wouled ,ind Vift far os Kirin",16,45,0.35555555555555557,7
+d06-037-06,207,"the mind . Very few people , under normal","the mind . Very few people , under rormal",1,41,0.024390243902439025,1
+e06-033-07,207,"to the mouth of a great salmon river , has",to the mouth of a great salmon rivernas,4,42,0.09523809523809523,3
+d06-113-00,208,"She will , in fact , be surprised at what peace","She wit , in foct , b rusprised at what poct",9,47,0.19148936170212766,5
+d06-041-04,208,a mother has news late at night that her,0 molthi thos news lost al piphit Ihat hir,15,40,0.375,8
+d06-086-02,208,rather than getting from one thing to the next .,rolhr thar plthin jrom ont thin to the next,13,48,0.2708333333333333,7
+d06-072-06,207,planning to do so or in fact being conscious,planning tod0 s0orin foctbeing consciovs,8,44,0.18181818181818182,8
+d06-086-01,208,"if she made a list , followed a routine of work",i ste mod o fist foNlowld a routine of wont,12,47,0.2553191489361702,8
+d06-100-01,207,"in a predetermined groove , I would","in A predet oninedgroove , ' would",6,35,0.17142857142857143,4
+d07-102-00,209,The Gemara continues with a saying of the,The Gemara continues with asaying of the,1,41,0.024390243902439025,2
+d07-100-08,209,"itself was quoted , almost as if it were a","itself was quoted , almost as if it were a",0,42,0.0,0
+d06-041-05,208,child is in danger . She will undertake a,shild is in damper. St wit undutat a,12,41,0.2926829268292683,6
+e06-053-00,208,Then they stop swimming and are caught . In,Thin thy Htop rerimminp ondar cooplt . Ir,15,43,0.3488372093023256,8
+d06-060-07,208,"inability to deal with life , especially under","inobitity lo deat wilt fif , L9pecioly unl",15,46,0.32608695652173914,7
+d07-082-06,209,"R. Joshua b. Levi . ) Finally , we note that","R. Joshura b. Leril Finally , we note that",6,44,0.13636363636363635,4
+d06-060-03,208,and is in fact no differently regarded than,"and ir in joct ,o odpmenly reparded har",14,43,0.32558139534883723,6
+e01-014-01,210,that he was a great man for lace - paying,that he was a great man for lace-paying,2,41,0.04878048780487805,3
+d07-093-07,209,the longer sugya which deals with all,the louger sugy a which deals with all,2,37,0.05405405405405406,3
+d07-096-08,209,whether the Heavenly Court concurred,whether the Heavenly Court concurred,0,36,0.0,0
+d07-096-04,209,accord but there was no approval of his action,accord but there was no approral of his action,1,46,0.021739130434782608,1
+d06-086-09,208,"be done and then work quietly through them ,","Dt dond and thiwort quiely Ihroupt thi ,",13,44,0.29545454545454547,7
+d06-086-07,208,thing else . If we would only sit down and,thinp 16r. I ut would onty sit down and,10,42,0.23809523809523808,6
+e06-033-01,207,"is strongest at spring tides , when without",is atrongestalopingfides when without,10,43,0.23255813953488372,5
+e06-033-09,207,in the constancy of this great herring fishery .,in the conglancyof this greatheringfisney .,8,48,0.16666666666666666,5
+d06-037-05,207,realize that tiredness itself is largely in,realice thar tiredness itselt is lasgely in,4,43,0.09302325581395349,4
+d07-096-00,209,Or it is possible that our sugya contains the,Or it is possible that our sagya coutains the,2,45,0.044444444444444446,2
+e06-021-08,206,"the drift , it probably has a survival value","the drift , it probeaboly bas a survioal valae",5,44,0.11363636363636363,4
+d06-037-00,207,"To others , the long hours of the night bring","To otners , the longnows of the night bring",5,45,0.1111111111111111,3
+d06-041-03,208,body who feels thoroughly tired . Suppose,Voy wtho fut Shoroophy frin . Suyppore,17,41,0.4146341463414634,6
+d07-089-01,209,known comment on the verse ; quoted by,kown coument on the verse ; quoted by,2,38,0.05263157894736842,2
+d06-086-05,208,he was a little more systematic . To drift,thwas o Litll morl syolumalic . T0 hift,15,42,0.35714285714285715,8
+d07-093-04,209,This can either mean that both sugyas are,This can either wean that both seegyas are,3,41,0.07317073170731707,2
+e01-018-05,210,unpaid bill for ' scarlet satin shoes with,unpaid bill for' scarlet satin shoes with,1,42,0.023809523809523808,2
+d07-085-06,209,reading of the Book of Esther is quoted,reading of the Book of E sther is quoted,1,39,0.02564102564102564,2
+d07-100-02,209,latter part of the verse by Rami bar Rabh,latter part of the verse by Rounn bar Rathr,6,41,0.14634146341463414,2
+e01-018-07,210,are very touching but then lace does place,are very touching but then lace does place,0,42,0.0,0
+d07-096-01,209,original question and answer and this is quoted,original question and answer and this is geoted,2,47,0.0425531914893617,1
+d06-041-06,208,"journey which , an hour before , she would","journy whict , ar hour Ayore , shewould",7,42,0.16666666666666666,6
+d07-093-03,209,quoted in the discussion on the Mishnah .,quoted in the discurssion on the Mishual .,3,41,0.07317073170731707,2
+d06-072-04,207,"homes . It is easy , desperately easy , to lead","nomes . I is casy , desperallyeasy to lead",8,47,0.1702127659574468,6
+d06-086-03,208,The business man would find that he reached,Th Gurin man would pind thot 4 reocthed,12,43,0.27906976744186046,6
+e01-018-04,210,among the effects left by Nell Gwyn is an,among the effects leff by Nell Guyn is an,2,41,0.04878048780487805,2
+d06-060-01,208,made this century is the way in which illness,nod fhis untery in theway in whit ithio,17,45,0.37777777777777777,8
+d07-096-02,209,in the other sugya . ( This can be supported by the,in the other s#gsea . ( This can be supported by the,3,51,0.058823529411764705,1
+e06-033-05,207,Knoll . Without an explanation of how it,Lool . Without an cxplonchion of how it,7,40,0.175,2
+d06-041-02,208,noting the effect of a new stimulus on some-,soting the 8at of o new Mtimrlos on romd-,12,44,0.2727272727272727,5
+d06-041-01,208,of tiredness to the body . This can be proved by,of hitwor to th Yooy . This caor be proved oy,14,48,0.2916666666666667,5
+e06-033-04,207,almost a mile on every tide at the Smith's,almggt amile oncvery tide attheomithis,9,42,0.21428571428571427,8
+d07-102-07,209,deals with a similar theme .,deals with a similar theme .,0,28,0.0,0
+d07-102-01,209,"Palestinian teacher , R. Eleazar ( 3rd Cent. ) :","Palestinan teacher , R. Fleagar (3rd Cent .) .",7,48,0.14583333333333334,7
+d06-100-00,207,"As it is , with so much of our life already","1s itis , with somuch of ourlife alteody",6,43,0.13953488372093023,8
+e06-021-09,206,in ensuring that the fry after hatching,in enesuring that thee fy affer hatdring,6,39,0.15384615384615385,5
+d06-072-01,207,their place of work and their associates at,their pbceof workand theirassociates at,5,43,0.11627906976744186,6
+e01-018-03,210,fine Point lace about four fingers broad ' and,"fine Point lace about four fingers broad "" and",1,46,0.021739130434782608,1
+e06-033-02,207,"wind you will "" set "" out - or drift to the east-","wind youwill ""set "" out-or driff to the east-",5,49,0.10204081632653061,8
+e06-070-08,207,essential to catch round fish whose,essential to caldn round fon wnovse,8,35,0.22857142857142856,3
+d07-100-01,209,is then quoted and the interpretation of the,is then quoted and the interpretation of the,0,44,0.0,0
+e01-014-03,210,didn't mean he was prepared to do as much,didvi't mean he was prepared to do as much,2,41,0.04878048780487805,1
+e06-070-06,207,but more films are needed to prove this .,"butmore filnsovenceded toprove this ,",9,41,0.21951219512195122,8
+e01-014-04,210,"for his lady , for he records testily : ' My wife","for his lady , for he records testily : ' Hy wife",1,49,0.02040816326530612,1
+d07-102-02,209,' The Holy Spirit manifested itself in three places :, The Holy spirit manifested itself in three places :,2,53,0.03773584905660377,2
+d06-072-08,207,"compartments but over the years it builds up ,","comportmenls butover the years it builds up ,",3,46,0.06521739130434782,3
+d06-100-06,207,ago to hear of a school who tried a six-,ago to hear of ascnool wno tried d six-,4,40,0.1,4
+e06-070-01,207,And in this film the rise of the fish was,Andin thio fim the rise of thefishws,6,41,0.14634146341463414,7
+d07-100-07,209,invariably quoted whenever the verse,invariably quroted whenever the verse,1,36,0.027777777777777776,1
+e06-021-07,206,accidental . Being contranatant or against,accidental . Being coutrenataut or against,3,42,0.07142857142857142,1
+d06-041-00,208,The mind tires first and conveys the impression,The mind fit ferst andconrey the impuesion,10,47,0.2127659574468085,5
+d07-102-03,209,"the court of Shem , the court of Samuel of Ramah ,","the court of Shemr , the court of Samel of Ramah ,",2,50,0.04,2
+d07-089-05,209,the divine Name is taken from the Mishnah .,the divine Name is taken from the Misbeah .,2,43,0.046511627906976744,1
+e06-070-00,207,Actually the seine net has little or no cover .,Actvally the seine net has litlle or no cover .,2,47,0.0425531914893617,2
+e01-018-01,210,reign of Charles 2 stating : ' Lost : a lawn 1hand-,"reign of Charles 2 stating : "" Lost. a lawn 1hand-",3,51,0.058823529411764705,3
+e06-070-02,207,"small , a matter of a foot or two . With round","small , a matter of afootor two .Withround",4,46,0.08695652173913043,6
+e01-014-00,210,We know from the diaries of Samuel Pepys,We know from the diaries of Samuel Pepys,0,40,0.0,0
+d07-082-02,209,"too , are necessary , but a careful examination","too , are necessary , but a careful examiination",1,47,0.02127659574468085,1
+d07-089-07,209,because the Mishnah deals with the,because theMishuah deals with the,2,34,0.058823529411764705,2
+e06-070-09,207,reaction to disturbance would be upwards .,reaction to disturboncewould be mpwards,5,42,0.11904761904761904,4
+d07-100-03,209,"is added , not because this is at all relevant","is added , not becouse this is at all relevanf",2,46,0.043478260869565216,2
+e06-070-05,207,would seem to be even more essential ;,would seern to be even more esentiol;s,6,38,0.15789473684210525,3
+d06-037-07,207,"conditions , work themselves to a standstill .","conditions ,wort themselves to astondstill .",4,46,0.08695652173913043,4
+e01-014-02,210,as much as 3 for a lace collar . But this,as much as 3 for a lace collar . But this,0,41,0.0,0
+d07-089-06,209,There is no reference to the Mishnah here,There is no refereerce to the Mishuah here,3,41,0.07317073170731707,2
+d07-100-06,209,become so well known that it was,become so well known that it was,0,32,0.0,0
+e06-021-10,206,are drifted back into the normal home,are oliffed beack ento fle rormal tome,9,37,0.24324324324324326,6
+e01-018-06,210,silver lace ' . The records of these tender trifles,"silver lace "" . The records of these fender trifles",2,51,0.0392156862745098,2
+d06-100-05,207,and I was interested some little while,"and ,ws interestend somelittle whifle",6,38,0.15789473684210525,6
+d06-037-04,207,to understand this a little better when we,toundorstand thisg little better whenve,6,42,0.14285714285714285,6
+e01-018-02,210,kercher with a broad hem laced round with,vcercher with a broad hem laced round with,2,41,0.04878048780487805,1
